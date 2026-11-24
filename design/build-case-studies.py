@@ -51,7 +51,7 @@ CASES = [
         'before': 'Launched paid ads from zero',
         'in':   '$15K',
         'inlab':  'spent last month',
-        'out':  '$80K+',
+        'out':  '$240K',
         'outlab': 'made back',
         'chip': 'Well over six figures in total',
         'note': '',
