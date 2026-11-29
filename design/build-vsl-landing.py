@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
-"""A VSL landing page, designed rather than wireframed.
+"""Two VSL landing pages, designed rather than wireframed.
 
-Everything on it is a placeholder in the slot it belongs in, so the page can be
-shown as the layout: the ICP callout, the offer statement, the video, the
-application and the booking, six case study videos, then the same application
-and booking again at the bottom for anyone who needed the proof first.
+Everything on them is a placeholder in the slot it belongs in, so each page can
+be shown as the layout.
 
-    ./build-vsl-landing.py    writes pages/vsl-landing.html
+    vsl-landing.html          the offer statement, the video, the application
+                              beside the booking, six case study videos, then
+                              the application and booking again
+    vsl-landing-rehook.html   the retargeting cut: no form at all, the video,
+                              six FAQ videos in the same grid, and the booking
+                              under them
+
+    ./build-vsl-landing.py
 """
 import os
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
-# The booking block appears twice: once under the video for the already sold,
-# once under the case studies for everyone who needed the proof first.
-BOOK = '''    <section class="book">
-
-      <div class="book__half">
+# The booking block, with the form beside it or on its own. On the rehook page
+# there is no form: that visitor has already filled one in.
+FORM = '''      <div class="book__half">
         <p class="book__k">Typeform</p>
         <div class="field"><span class="field__q"></span><span class="field__a"></span></div>
         <div class="field"><span class="field__q" style="width:58%%"></span>
@@ -29,7 +32,11 @@ BOOK = '''    <section class="book">
 
       <div class="book__rule"></div>
 
-      <div class="book__half">
+'''
+
+BOOK = '''    <section class="book%s">
+
+%s      <div class="book__half">
         <p class="book__k">Calendly</p>
         <div class="cal">
           <div class="cal__head"><span class="cal__m"></span>
@@ -37,27 +44,33 @@ BOOK = '''    <section class="book">
           </div>
           <div class="cal__grid">%s</div>
         </div>
-        <div class="slots"><span></span><span class="on"></span><span></span></div>
+        <div class="slots"><span></span><span class="on"></span><span></span></div>%s
       </div>
 
     </section>'''
 
 
-def book(label, picked):
+def book(label, picked, form=True):
     cells = ''.join('<i%s></i>' % (' class="on"' if i == picked else
                                    ' class="off"' if i < 3 or i > 30 else '')
                     for i in range(35))
-    return BOOK % (label, cells)
+    return BOOK % ('' if form else ' book--solo',
+                   (FORM % label) if form else '',
+                   cells,
+                   '' if form else '\n        <button class="btn">%s</button>' % label)
 
 
-CASES = '\n'.join(
-    '''      <article class="case">
+def videos(label):
+    """Six video cards, three to a row. The FAQ grid is the case study grid:
+    same card, same rhythm, so the page reads as one thing."""
+    return '\n'.join(
+        '''      <article class="case">
         <div class="case__th">
           <span class="case__play"></span>
           <span class="case__len">1&ndash;3 min</span>
         </div>
-        <p class="case__t">Case Study %d</p>
-      </article>''' % (i + 1) for i in range(6))
+        <p class="case__t">%s %d</p>
+      </article>''' % (label, i + 1) for i in range(6))
 
 HTML = '''<!doctype html>
 <html lang="en">
@@ -147,6 +160,8 @@ body {
   background: var(--surface); border: 1px solid var(--hairline);
   border-radius: 24px; box-shadow: 0 4px 24px rgba(20, 30, 50, 0.06);
 }
+.book--solo { grid-template-columns: 1fr; max-width: 640px; margin-left: auto;
+               margin-right: auto; }
 .book__rule { background: var(--hairline); }
 .book__k {
   margin: 0 0 22px;
@@ -253,7 +268,7 @@ body {
 
   <header class="hero">
     <span class="eyebrow">ICP Callout</span>
-    <h1 class="h1">Headline: ICP Based Offer Statement</h1>
+    <h1 class="h1">__HEAD__</h1>
     <p class="sub">Subheader</p>
   </header>
 
@@ -262,20 +277,7 @@ body {
     <div class="video__bar"><span></span></div>
   </div>
 
-__BOOK1__
-
-  <section class="cases">
-    <div class="cases__h">
-      <h2>Case Studies</h2>
-      <p>1&ndash;3 min each</p>
-    </div>
-
-    <div class="grid">
-__CASES__
-    </div>
-  </section>
-
-__BOOK2__
+__BODY__
 
 </main>
 
@@ -283,9 +285,32 @@ __BOOK2__
 </html>
 '''
 
+
+def section(title, note, cards):
+    return '''  <section class="cases">
+    <div class="cases__h">
+      <h2>%s</h2>
+      <p>%s</p>
+    </div>
+
+    <div class="grid">
+%s
+    </div>
+  </section>''' % (title, note, cards)
+
+
 os.makedirs('pages', exist_ok=True)
-path = 'pages/vsl-landing.html'
-open(path, 'w').write(HTML.replace('__BOOK1__', book('Apply', 17))
-                          .replace('__BOOK2__', book('Apply', 24))
-                          .replace('__CASES__', CASES))
-print('wrote %s' % path)
+PAGES = [
+    ('vsl-landing.html', 'Headline: ICP Based Offer Statement',
+     '\n\n'.join([book('Apply', 17),
+                  section('Case Studies', '1&ndash;3 min each', videos('Case Study')),
+                  book('Apply', 24)])),
+    ('vsl-landing-rehook.html', 'Reassure + Rehook',
+     '\n\n'.join([section('FAQ', '1&ndash;3 min each', videos('FAQ')),
+                  book('Book a call', 19, form=False)])),
+]
+
+for name, head, body in PAGES:
+    path = 'pages/%s' % name
+    open(path, 'w').write(HTML.replace('__HEAD__', head).replace('__BODY__', body))
+    print('wrote %s' % path)
