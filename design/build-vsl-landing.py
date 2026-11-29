@@ -7,9 +7,10 @@ be shown as the layout.
     vsl-landing.html          the offer statement, the video, the application
                               beside the booking, six case study videos, then
                               the application and booking again
-    vsl-landing-rehook.html   the retargeting cut: no form and no booking, the
-                              video, six FAQ videos, then the case studies in
-                              the same grid under them
+    vsl-landing-rehook.html   the retargeting cut: the headline alone, no
+                              callout, no subheader, no form and no booking;
+                              the video, six FAQ videos, then the case studies
+                              in the same grid under them
 
     ./build-vsl-landing.py
 """
@@ -267,10 +268,8 @@ body {
 <main class="wrap">
 
   <header class="hero">
-    <span class="eyebrow">ICP Callout</span>
-    <h1 class="h1">__HEAD__</h1>
-    <p class="sub">Subheader</p>
-  </header>
+__EYEBROW__    <h1 class="h1">__HEAD__</h1>
+__SUB__  </header>
 
   <div class="video">
     <span class="video__play"></span>
@@ -300,18 +299,25 @@ def section(title, note, cards):
 
 
 os.makedirs('pages', exist_ok=True)
+# (file, headline, body, the callout and subheader above and below it)
 PAGES = [
-    ('vsl-landing.html', 'Headline: ICP Based Offer Statement',
+    ('vsl-landing.html', 'Headline: ICP Based Offer Statement', True,
      '\n\n'.join([book('Apply', 17),
                   section('Case Studies', '1&ndash;3 min each', videos('Case Study')),
                   book('Apply', 24)])),
-    ('vsl-landing-rehook.html', 'Reassure + Rehook',
+    ('vsl-landing-rehook.html', 'Reassure + Rehook', False,
      '\n\n'.join([section('FAQ', '1&ndash;3 min each', videos('FAQ')),
                   section('Case Studies', '1&ndash;3 min each',
                           videos('Case Study'))])),
 ]
 
-for name, head, body in PAGES:
+for name, head, framing, body in PAGES:
     path = 'pages/%s' % name
-    open(path, 'w').write(HTML.replace('__HEAD__', head).replace('__BODY__', body))
+    open(path, 'w').write(
+        HTML.replace('__HEAD__', head)
+            .replace('__EYEBROW__',
+                     '    <span class="eyebrow">ICP Callout</span>\n' if framing else '')
+            .replace('__SUB__',
+                     '    <p class="sub">Subheader</p>\n' if framing else '')
+            .replace('__BODY__', body))
     print('wrote %s' % path)
