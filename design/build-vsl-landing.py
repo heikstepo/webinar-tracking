@@ -7,9 +7,9 @@ be shown as the layout.
     vsl-landing.html          the offer statement, the video, the application
                               beside the booking, six case study videos, then
                               the application and booking again
-    vsl-landing-rehook.html   the retargeting cut: no form at all, the video,
-                              six FAQ videos in the same grid, and the booking
-                              under them
+    vsl-landing-rehook.html   the retargeting cut: no form and no booking, the
+                              video, six FAQ videos, then the case studies in
+                              the same grid under them
 
     ./build-vsl-landing.py
 """
@@ -307,7 +307,8 @@ PAGES = [
                   book('Apply', 24)])),
     ('vsl-landing-rehook.html', 'Reassure + Rehook',
      '\n\n'.join([section('FAQ', '1&ndash;3 min each', videos('FAQ')),
-                  book('Book a call', 19, form=False)])),
+                  section('Case Studies', '1&ndash;3 min each',
+                          videos('Case Study'))])),
 ]
 
 for name, head, body in PAGES:
