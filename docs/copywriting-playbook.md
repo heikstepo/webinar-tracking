@@ -1,6 +1,6 @@
 # Sol Twenty ad copywriting playbook
 
-11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (167 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
+11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (168 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
 
 ---
 
@@ -8,7 +8,7 @@
 
 1. **Flow.** It has to roll like someone talking, top to bottom, with no hard stops. Flow beats everything, including being short (35, 43).
 2. **Clarity.** Every line says one plain thing a 12-year-old would get (41, 58).
-3. **Length.** Cut only after 1 and 2 are right, and never by breaking a beat (36, 44). Cut words, not belief shifts. Keep every step that moves what they believe (in Ad 2: it's not on your team, you never actually ran LinkedIn, running it is a full-time job), even when the how says some of it again; trim inside the lines instead (160, 163).
+3. **Length.** Cut only after 1 and 2 are right, and never by breaking a beat (36, 44). Cut words, not belief shifts. Keep every step that moves what they believe (in Ad 2: it's not on your team, you never actually ran LinkedIn, running it is a full-time job), even when the how says some of it again; trim inside the lines instead, and compress: one blunt line can carry a shift the viewer finishes themselves (160, 163, 168).
 4. **Safe and true.** Nothing we can't back, nothing Meta will flag, nothing the sales call takes back (11, 92, 136-141).
 
 If a line is clever but stops the voice, it goes.
@@ -49,6 +49,8 @@ A founder's opinion or reaction to his own proof, said like to a peer ("It's act
 Hook on their situation → what's really going on (one chain) → the fix mirrors the chain in the same words the other way round → we do it → proof → CTA (17, 53). Bring "we" in late, fitted to that ad's logic, never as a template line ("And that's exactly what we do at my company…") (13, 49, 73). Once the hook makes the problem clear, jump to the fix; don't re-teach it (51).
 
 A belief shift starts from something they said on the calls and moves it ("LinkedIn hasn't been the channel that we've gotten clients" → "you never actually ran it, someone posted every once in a while"). Claims stacked to lead up to our mechanism aren't shifts ("your clients sign because of you, not the company… you need 2 things") (164).
+
+The shape of Heik's Ad 2 cut (168): their setup → the obvious outcome, said bluntly ("So OBVIOUSLY it's not gonna get you any clients.") → the why in one line → close off the next alternative ("sure you could post yourself… but… you probably don't have the time to do it consistently") → the offer as the answer, outcome plus deadline ("That's why we're gonna build…") → a three-beat how (what goes in, what comes out, what happens on top of that) → proof → CTA.
 
 ### Mechanism ads
 Teach the concept first and answer the question you raised with the concept, not with "that's how we do it" (73). Define the idea by its job in one line, describe the mechanism by stages, attach proof to the method (75). One mechanism per ad (29).
