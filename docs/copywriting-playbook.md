@@ -1,6 +1,6 @@
 # Sol Twenty ad copywriting playbook
 
-11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (162 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
+11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (163 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
 
 ---
 
@@ -8,7 +8,7 @@
 
 1. **Flow.** It has to roll like someone talking, top to bottom, with no hard stops. Flow beats everything, including being short (35, 43).
 2. **Clarity.** Every line says one plain thing a 12-year-old would get (41, 58).
-3. **Length.** Cut only after 1 and 2 are right, and never by breaking a beat (36, 44). Don't explain the fix twice: if a "you need 2 things" step and the how block say the same thing, keep only the how. Heik's own draft for the set is the yardstick; a problem ad for the aware ICP runs about 200 words (160).
+3. **Length.** Cut only after 1 and 2 are right, and never by breaking a beat (36, 44). Cut words, not belief shifts. Keep every step that moves what they believe (it's not on your team, clients sign because of you, nothing happens after a look, you need 2 things, it's a full-time job), even when the how says some of it again; trim inside the lines instead (160, 163).
 4. **Safe and true.** Nothing we can't back, nothing Meta will flag, nothing the sales call takes back (11, 92, 136-141).
 
 If a line is clever but stops the voice, it goes.
