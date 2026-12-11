@@ -13,7 +13,9 @@ Instead of "doing over a million a year", use details only an established compan
 
 A small or brand-new business doesn't see itself in any of these, so it scrolls on.
 
-## Different person, same company
+## Different person, same company (dropped)
+
+Heik: "nah, fuck this, I mean like persona, but no worries there." Kept here for the record only; not for ads.
 
 | # | Who | Angle | Hook idea | From the calls |
 |---|---|---|---|---|
@@ -38,9 +40,9 @@ A small or brand-new business doesn't see itself in any of these, so it scrolls 
 | 9 | Keep referrals coming | Your referral partners forget what you do | "Your best referral partners can't send you clients if they forgot what you do." | Radon founder lives on realtor referrals; AI consultant on referral partners. Builds on referrals instead of knocking them (rule 151) |
 | 10 | Your sales team's pipeline, not your brand | Personal brand is the wrong word | "This isn't about building a personal brand… it's about what your sales team has to work with on Monday." | Founders who don't want to be influencers (carbon credits CEO looking at AI influencer videos; "showing off" worry in earlier calls) |
 
-Recommended first: 1, 5 and 9.
-- 1 reaches a second buyer inside the same company, the one who feels the pipeline every week, and only companies with a sales leader qualify.
+Recommended first: 5, 9 and 7.
+- 7 talks to founders who already pay to meet clients in person (events, associations), so it qualifies on spend and stage.
 - 5 is a pain only long, high-value B2B sales have, so it qualifies hard on its own.
 - 9 fits the ICP's referral world and says something nobody else in the space says.
 
-Checks before writing: no client names or deal details from the calls in the ads; 1 must not read as going around the founder; 10 needs to match what the VSL promises (rule from the 7.1 notes: one offer everywhere).
+Checks before writing: no client names or deal details from the calls in the ads; 10 needs to match what the VSL promises (rule from the 7.1 notes: one offer everywhere).
