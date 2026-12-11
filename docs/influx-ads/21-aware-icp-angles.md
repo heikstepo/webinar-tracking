@@ -204,3 +204,52 @@ Each angle lists the strong fits it comes from. The first group has two or more.
 **Scared someone else will get your message wrong.** (A, head of sales)
 - "my fear is that we get misinformation out"
 - "that's when I've had to do a lot of damage control"
+
+## Filter: two or more strong fits, and already sold on LinkedIn
+
+Heik asked: `backed by multiple strong fits AND also sold on linkedin already what angles come into play`.
+
+### All 3 strong fits were already sold on LinkedIn
+
+- B: "LinkedIn, I am convinced after this year, anything else is just a waste of my time from a marketing standpoint."
+- A, CEO: "they're on LinkedIn because they're the buyers within the organizations"
+- A, head of sales: "the world now revolves around thought leaders"
+- C: "that's where I'm trying to target more of the realators on LinkedIn" / "use that platform to show what we've built"
+
+They were sold on LinkedIn being where their clients are and where to be seen. Only B was sure it brings clients.
+
+### What's in, and what's out
+
+So the filter keeps the angles where LinkedIn is a given and the ad only has to sell us and the mechanism. It drops the angles whose job is to argue for LinkedIn:
+- a big jump next year
+- grew on referrals, then stalled
+- "I'm old school… face to face"
+- calls with people who go nowhere
+- planning next year's marketing
+
+It also drops every angle with only one strong fit behind it, including `built it and let go`, which only A's head of sales lived.
+
+| Angle | Strong fits | Already in Heik's doc |
+|---|---|---|
+| On LinkedIn, never set up for clients | A, B, C | Ad 7 |
+| No time to post on LinkedIn | A, B, C | Ad 6 |
+| "I know myself and I won't do it by myself. I'll pay for it, I won't do it" | B, C (A's CEO also picked done for you: "we don't have bandwidth or time to uh do much") | Ad 4 |
+| Team member posts every once in a while | A, C | Ad 2 |
+| Paid someone and it didn't work out | A, B | Ad 5 |
+| Not aware LinkedIn can generate calls | A, C | Ad 3 |
+| The people you want are on LinkedIn, and you're barely there | A, C | New |
+| The founder is the whole sales and marketing team | B, C | New |
+| "We haven't told the world" | B, C | New |
+| Views and impressions, no clients | B, C | New |
+| Comparing ways to get LinkedIn done right now (agencies, a hire, AI) | A, B | New |
+
+**Notes on the new ones:**
+
+- **Not aware LinkedIn can generate calls.** It fits the filter because they're sold on LinkedIn as the place to be. They just haven't seen it book calls, and booking calls is the mechanism, so the ad sells us, not LinkedIn.
+- **Views and impressions, no clients:**
+  - B: "Well, look at all the impressions we got."
+  - C: "I see people looking at it still… but it doesn't mean anything"
+- **Comparing ways to get LinkedIn done:**
+  - B: "I've got a couple other appointments that I'm looking at because I want to hire an agency" / "we're hiring a couple of two other guys that that are just more LinkedIn specialist"
+  - A, CEO: "a company that does AI influencers" / "but I think LinkedIn is their main one"
+  - This is the most aware person there is: already buying. Compare by what the other options do, never knock them (rule 129).
