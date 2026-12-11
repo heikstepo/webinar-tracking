@@ -108,3 +108,99 @@ Almost every B2B founder I talk to is already on LinkedIn in some way… Someone
 - **Tried LinkedIn automation and got nothing.**
   - C: "I did try before I use Dripify" / "I didn't see very little fruit from that at all."
   - Only if Heik lifts rule 151 for this one.
+
+## More angles from the 3 strong fits (A, B, C)
+
+Heik asked: `like those top 3 strong fit prospects, what other angles are there`. These are situations from the carbon credits company (A, the CEO and the head of sales), the IT owner (B) and the radon owner (C), named the way they said them.
+
+Each angle lists the strong fits it comes from. The first group has two or more.
+
+### Backed by two or more strong fits
+
+**The founder is the whole sales and marketing team.** (B, C)
+- C: "pretty much just me doing the growth part" / "the crews do the installs and I do the growth, marketing, the sales"
+- B: "my livelihood, my uh paycheck, my everything at the end of the day decides on me"
+
+**The people you want to sell to are on LinkedIn, and you're barely there.** (A, C)
+- A, CEO: "for the audience we're looking to achieve now, I would say they're on LinkedIn because they're the buyers within the organizations, not the, you know, CEOs and CFOs"
+- C:
+  - "I'm not much on there"
+  - "about half our business comes from realators from real estate transactions. And so that's where I'm trying to target more of the realators on LinkedIn"
+  - "now I'm getting 12 installs a year from one person versus you know one"
+
+**"I'm old school. We grew because I would do this face to face."** (A, B)
+- B: "I'm old school. We grew because I would do this face to face." / "And how do we convey that to people?"
+- A, CEO: "I've been in business 27 years" / "we're already crossed three gates by the time we come through the door"
+
+**A big jump planned for next year.** (A, B, C)
+- C: "Ex uh extreme growth." / "I want to do five next year and so it's massive." / "We're going have to spend a lot more marketing, right? To get to where I want to go."
+- B: "And we want to grow to uh 1.5 million a year for the next three years."
+- A, CEO: "close out the year with uh some more to hit next year with a real big bang."
+- **Watch:** no revenue figures in the ad (rule 156).
+
+**Grew on referrals, then stalled.** (A, B)
+- B: "we grew just by luck our organic and just by referrals" / "it's just been stagnant"
+- A, head of sales: "the leads right now are coming through referrals and there's nothing online and we don't have a presence online like I think we should."
+- **Watch:** referrals got them here. Never knock them (rule 151).
+
+**"We haven't told the world."** (B, C)
+- B:
+  - "But we haven't told the world that we can do that kind of stuff."
+  - "how do I go tell the world that I got it figured out"
+  - "How do I get my story out is where I'm like… suffering."
+- C: "just like as an expert in my industry, right? and then use that platform to show what we've built"
+
+**Calls with people who go nowhere.** (A, B)
+- A, CEO, about his commissioned sales team: "talk to these people and waste time and not go anywhere"
+- B: "when I see 20 and 20 goes to 10, 10, 10 is just, you know, hey, we're starting out. I don't have any business… that's just a waste of my time."
+
+**Planning next year's marketing: LinkedIn, SEO, or a lead gen company.** (A, B, C)
+- A, head of sales: "One is getting started with LinkedIn. Another is working with just a lead generation company" / "And then the other one is uh SEO work" / "I really think we need all three strategies."
+- C: "we're trying to forecast budget new marketing"
+- B: "LinkedIn, I am convinced after this year, anything else is just a waste of my time from a marketing standpoint."
+- **Watch:** `why not LinkedIn too`, never `instead of` (rule 151). B's line knocks the other channels, so it stays out of the ad.
+
+### Backed by one strong fit
+
+**"Marketing is probably the only thing that I don't have that relationship with."** (A, CEO)
+- "unfortunately marketing is probably the only thing that I don't have that relationship with. I mean, I've been in business 27 years, and I can call electricians"
+- "to my warehouses probably before I can get there"
+
+**We're just a bunch of nerds.** (B)
+- "we're just bunch of nerds"
+- "get bunch of babbling nerds to talk like this business. They they'll just jargon your words out."
+
+**Retiring in three years, and you want to hand it off.** (B)
+- "I'm going to be 60 next year. I'm going to retire in three years. And I want to hand it off."
+
+**Talking to a few LinkedIn agencies right now.** (B)
+- "I've got a couple other appointments that I'm looking at because I want to hire an agency"
+- "I am shopping this around"
+- **Watch:** compare by what other agencies do, never knock them (rule 129).
+
+**About to hire someone in-house for LinkedIn.** (B)
+- "we're hiring a couple of two other guys that that are just more LinkedIn specialist is what I call"
+- "Because if not, then I'll just hire internal what I got and I can grow it that way."
+
+**Looking at an AI clone to post for you.** (A, CEO)
+- "We were just talking the other day to um a company that does AI influencers. they record a video of you and then does the content creation"
+- "transformed to a robot of you that mimics your voice and look and facial features"
+
+**I'm not tech savvy.** (A, CEO)
+- "I'm about the furthest from techsavvy as there is"
+- "I just kind of hit it cowboyish, figure it out as I go. But I don't understand a lot of this stuff."
+- "My dog's above my level of expertise on this stuff."
+
+**The founder's a visionary, not a great speaker.** (A, said by the head of sales about the CEO)
+- "Bo's a visionary. So, getting the message out for Bo, he's not a great speaker."
+
+**More capacity than clients.** (A, CEO)
+- "we've got so much more capacity than what we're doing and we want to be able to capitalize on the capacity"
+
+**The pipeline stops every time you're busy closing.** (B)
+- "I can't consistently nurture because now I'm going to go close and onboard the customer"
+- "I don't want to get into this start, stop, start, stop."
+
+**Scared someone else will get your message wrong.** (A, head of sales)
+- "my fear is that we get misinformation out"
+- "that's when I've had to do a lot of damage control"
