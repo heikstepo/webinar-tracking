@@ -8,15 +8,18 @@ Heik's angles, from his doc "Influx Ad Scripts December 2026", scripted one at a
 2. **Ad 2's proof is Scott**, using the real numbers from the V2 scripts (5.1): 4,000 new followers, 34 booked calls, $120,000 in 12 weeks. Swap in another case if you'd rather.
 3. **Ad 2's hook is a real call** (the radon founder, 1 Dec). The ad carries no name, no business details and no pronoun for the founder.
 
-## Ad 2: Team member posts every once in a while (v5)
+## Ad 2: Team member posts every once in a while (v6)
 
-v5 is Heik's rewrite of the opening, word for word, from "B2B founders, stop letting…" to "…doesn't bring in business for a company like yours…". He asked for "a connection here" between that line and "That's a full-time job, so at my company Influx, we do all of it for you…". The four bridge lines are the only new copy. The how, the proof and the CTA are the same as v4.
+v6, after Heik's note on the how block: "we can not just copy this or other sections over and over again for each ad / we need message diversity". The how, the proof and the CTA are now written for this ad only. Heik's opening and the bridge are the same as v5.
 
-The bridge has to do two jobs:
-- **Answer the belief from the line before.** That line is "it looks like LinkedIn just doesn't bring in business". The bridge answers with: LinkedIn was never the problem, nobody was running it.
-- **Name the work, so "That's a full-time job" has something to point to.** The work is posting every weekday and following up until people book.
-
-Each line also picks up the one before it ("running it" → "Running it means…") (148, 166).
+What changed and why:
+- **The how.** v5 reused Ad 1's four lines word for word. v6 shows only the parts that answer this ad's problem, each one mirroring a line of the chain:
+  - "LinkedIn just isn't their job" → `We take LinkedIn off your team's plate completely`.
+  - "whenever they get a minute" → `our writers… post as you every weekday`.
+  - "nothing comes from it" → `works every comment and message until it's a booked call`.
+  - The founder's own time, `about 10 minutes a month, signing off on your posts`. The profile rebuild and the wording "sit down with us for about an hour so we get your stories and how you talk" stay in Ad 1.
+- **The proof.** Scott is in 1.1, 2.1, 3.2 and 5.1, so Ad 2 uses Tony (5.2) instead. His company's LinkedIn before Influx fits this ad: 4 posts with 29 engagements between them. The numbers are from 5.2: over 3,000 new followers, 38 booked calls, $102,000 in revenue in the first 12 weeks. The ad says "their", for the company, so it needs no pronoun for Tony.
+- **The CTA.** It's not the "on the backend" close from 1.2 and 1.3. It ties back to this ad's own idea, a "full-time job", and still carries the 30 qualified calls in 90 days.
 
 ```
 B2B founders, stop letting someone on your team post on your LinkedIn every once in a while…
@@ -41,43 +44,34 @@ And following up with everyone who engages until they book a call…
 
 That's a full-time job, so at my company Influx, we do all of it for you…
 
-At the start, you sit down with us for about an hour so we get your stories and how you talk…
+We take LinkedIn off your team's plate completely…
 
-Then we rebuild your whole profile, write and post for you every weekday, in your voice…
+One call with you gives our writers enough of your stories to post as you every weekday…
 
-And our team handles your DMs and books the qualified calls straight into your calendar.
+Our team works every comment and message until it's a booked call on your calendar…
 
-You spend about 10 minutes a month looking over your posts… that's it.
+And your part is about 10 minutes a month, signing off on your posts…
 
-That's how Scott, who runs an IT consulting firm, went from mostly company reposts…
+Tony runs sales at a GovTech company…
 
-To 4,000 new followers, 34 booked calls and $120,000 in revenue in 12 weeks.
+Before we came in, their whole LinkedIn was 4 posts with 29 engagements between them…
+
+12 weeks later, they had over 3,000 new followers, 38 booked calls and $102,000 in revenue…
 
 So if someone on your team posts on your LinkedIn every once in a while…
 
-Click below and I'll show you how we'd grow your LinkedIn brand, posting every weekday in your voice…
+Click below and I'll show you what it looks like when LinkedIn is someone's full-time job…
 
-AND get you 30 qualified calls booked in the next 90 days on the backend.
-```
-
-**Other bridge, if you want it punchier** (it replaces the four lines between "…a company like yours…" and "That's a full-time job…"):
-
-```
-But it does…
-
-When someone's actually running it…
-
-Which means posting every weekday…
-
-And following up with everyone who engages until they book a call…
+And how we'd book you 30 qualified calls in the next 90 days.
 ```
 
 ### Where each line comes from
 
 Double quotes are the prospect's own words; script lines and our docs are in backticks.
 
-- **The opening:** Heik's rewrite. Behind it: the radon founder, "my secretary tries to post every once in a while"; the carbon credits CEO, "probably being generated by our IT team"; and Tony's marketing manager (9 Oct).
+- **The opening:** Heik's rewrite. Behind it: the radon founder, "my secretary tries to post every once in a while"; the carbon credits CEO, "probably being generated by our IT team"; and Tony's marketing manager from the 9 Oct prospect call (a different Tony from the case study).
 - **The belief, `doesn't bring in business for a company like yours`:** D, "LinkedIn hasn't been the channel that we've gotten clients"; the radon founder, "I don't really recall getting much business from LinkedIn that I know of, like direct business".
-- **The bridge, `LinkedIn was never the problem… Nobody was actually running it…`:** the belief shift from rule 164.
-- **The how:** Heik's own lines from Ad 1, word for word.
-- **Proof:** Scott, from 5.1. His before was `mostly reposts of company articles and product announcements`.
+- **The bridge:** the belief shift from rule 164; Heik's `That's a full-time job` line follows it.
+- **`One call with you`:** the onboarding call. Alex on the 1 Dec call: `it's an hour… we're pretty much going to interview you`.
+- **`works every comment and message until it's a booked call`:** this is Heik's `our team handles your DMs` claim. The open item about who handles DMs still applies.
+- **Proof:** 5.2 (Tony), `They had 4 posts in total and just 29 engagements combined` / `over 3,000 new followers, 38 booked calls and $102,000 in revenue in the first 12 weeks`.
