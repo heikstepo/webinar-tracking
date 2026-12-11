@@ -1,6 +1,6 @@
 # Sol Twenty ad copywriting playbook
 
-11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (159 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
+11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (161 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
 
 ---
 
@@ -8,7 +8,7 @@
 
 1. **Flow.** It has to roll like someone talking, top to bottom, with no hard stops. Flow beats everything, including being short (35, 43).
 2. **Clarity.** Every line says one plain thing a 12-year-old would get (41, 58).
-3. **Length.** Cut only after 1 and 2 are right, and never by breaking a beat (36, 44).
+3. **Length.** Cut only after 1 and 2 are right, and never by breaking a beat (36, 44). Don't explain the fix twice: if a "you need 2 things" step and the how block say the same thing, keep only the how. Heik's own draft for the set is the yardstick; a problem ad for the aware ICP runs about 200 words (160).
 4. **Safe and true.** Nothing we can't back, nothing Meta will flag, nothing the sales call takes back (11, 92, 136-141).
 
 If a line is clever but stops the voice, it goes.
@@ -66,6 +66,7 @@ First line is the biggest proof, with the targeting words in it. Then stack resu
 - **The hook is targeting.** Meta reads the words. Put the ICP words in the first two lines (for Influx: LinkedIn, B2B, founders, or details only an established company recognises) so the wrong people scroll on (83, 156).
 - **Qualify through what they recognise, not a revenue number.** A sales team, deals worth tens of thousands, long sales cycles, years of referrals, the founder still closing every deal (156).
 - **Statements, not rhetorical questions** (67). No quote hooks as a default (20). No setup line before the point.
+- **Line one carries the point or opens a loop.** "I had a call with a B2B founder whose secretary…" makes them wait for the payoff. Lead with the result ("A B2B founder told me on a call they couldn't remember any business LinkedIn had ever brought them…") or a loop the next lines close ("Those posts are going out under the wrong name…"). Give several hooks of different types on one body so Heik can pick (161).
 - **Vary the type.** Most common reason, "I find it funny how…", "Stop doing X… No, seriously", sweeping claim, real question with a number, "if I were in your shoes", fun fact, the founder's own take (21).
 - **Simple words.** "who get nothing out of LinkedIn", not "whose LinkedIn isn't going anywhere" (58).
 - **No emotional bait.** They're sophisticated. State the problem as a business trade-off, matter-of-fact (33). Never give them a feeling they don't have ("tired of…") (70).
