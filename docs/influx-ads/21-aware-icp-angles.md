@@ -6,6 +6,8 @@ My first list turned each situation into a concept ("nobody hires a company page
 
 Ad 1 in his doc ("One Time Payment") is an unfinished iteration of the competitor ad. It isn't part of this list.
 
+**Update:** Heik called this set right ("I feel like we already got the right angles"). His seven are the ones to script. The extra angles at the end of this file are reference only.
+
 ## Team member posts every once in a while
 
 - **C:**
