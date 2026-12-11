@@ -8,74 +8,36 @@ Heik's angles, from his doc "Influx Ad Scripts December 2026", scripted one at a
 2. **Ad 2's proof is Scott**, using the real numbers from the V2 scripts (5.1): 4,000 new followers, 34 booked calls, $120,000 in 12 weeks. Swap in another case if you'd rather.
 3. **Ad 2's hook is a real call** (the radon founder, 1 Dec). The ad carries no name, no business details and no pronoun for the founder.
 
-## Ad 2: Team member posts every once in a while (v4)
+## Ad 2: Team member posts every once in a while (v5)
 
-The idea in one line: they think LinkedIn doesn't bring in business for a company like theirs, but they never actually ran it. Someone on the team posted every once in a while. Running it means every weekday plus follow-up until they book, and that's a full-time job, so we do it.
+v5 is Heik's rewrite of the opening, word for word, from "B2B founders, stop letting…" to "…doesn't bring in business for a company like yours…". He asked for "a connection here" between that line and "That's a full-time job, so at my company Influx, we do all of it for you…". The four bridge lines are the only new copy. The how, the proof and the CTA are the same as v4.
 
-v4, after two notes on v3. First: "this is a bullshit belief shift", on the block "your clients don't sign because of the company… They sign because of you… even when people look at your profile, nothing happens… you need 2 things". Those were claims stacked to reach our offer, not a belief they hold. Second: "man for the hooks be more disruptive".
+The bridge has to do two jobs:
+- **Answer the belief from the line before.** That line is "it looks like LinkedIn just doesn't bring in business". The bridge answers with: LinkedIn was never the problem, nobody was running it.
+- **Name the work, so "That's a full-time job" has something to point to.** The work is posting every weekday and following up until people book.
 
-The belief shift, from the calls:
-- **What they believe:** LinkedIn hasn't brought them business (3 leads: C, D, E).
-- **What it really was:** someone on the team posting every once in a while, because LinkedIn isn't their job.
-- **The shift:** you never actually ran LinkedIn. Running it means every weekday, plus someone who follows up until people book. That's a full-time job, so we do it.
+Each line also picks up the one before it ("running it" → "Running it means…") (148, 166).
 
-### Hooks (pick one)
-
-Each one opens on a line that contradicts what they assume, or names their setup bluntly. All five run into the same body, which starts "Now, that's not on your team…".
-
-**A. Contrarian claim**
 ```
-B2B founders, you've never actually tried LinkedIn…
-
-Someone on your team posting every once in a while doesn't count…
-```
-
-**B. Blame flip**
-```
-LinkedIn didn't fail your B2B company…
-
-Nobody was ever really running it…
-
-Just someone on the team posting every once in a while…
-```
-
-**C. Curiosity**
-```
-The person running your B2B company's LinkedIn has a completely different job…
-
-A secretary, a marketing person, sometimes the IT team, posting every once in a while…
-```
-
-**D. Blunt callout**
-```
-B2B founders, a secretary posting on your LinkedIn every once in a while is not a strategy…
-
-And that's exactly how a lot of the founders I talk to run it…
-```
-
-**E. "Stop… No, seriously"**
-```
-B2B founders, stop judging LinkedIn by what someone on your team posts every once in a while…
+B2B founders, stop letting someone on your team post on your LinkedIn every once in a while…
 
 No, seriously…
 
-That's not LinkedIn, that's a side job…
-```
+A lot of the founders I talk to have a secretary, a marketing person or even the IT team posting now and then…
 
-### Body (the same after every hook)
-
-```
-Now, that's not on your team…
+So OBVIOUSLY it’s not gonna get you any clients.
 
 LinkedIn just isn't their job, so it goes out whenever they get a minute…
 
 And when nothing comes from it, it looks like LinkedIn just doesn't bring in business for a company like yours…
 
-But posting every once in a while was never going to bring in clients…
+But LinkedIn was never the problem…
 
-To do that, it has to go out every weekday…
+Nobody was actually running it…
 
-And someone has to follow up with everyone who engages until they book a call…
+Running it means posting every weekday…
+
+And following up with everyone who engages until they book a call…
 
 That's a full-time job, so at my company Influx, we do all of it for you…
 
@@ -98,16 +60,24 @@ Click below and I'll show you how we'd grow your LinkedIn brand, posting every w
 AND get you 30 qualified calls booked in the next 90 days on the backend.
 ```
 
+**Other bridge, if you want it punchier** (it replaces the four lines between "…a company like yours…" and "That's a full-time job…"):
+
+```
+But it does…
+
+When someone's actually running it…
+
+Which means posting every weekday…
+
+And following up with everyone who engages until they book a call…
+```
+
 ### Where each line comes from
 
 Double quotes are the prospect's own words; script lines and our docs are in backticks.
 
-- **The belief, `it looks like LinkedIn just doesn't bring in business for a company like yours`:** D, "LinkedIn hasn't been the channel that we've gotten clients". The radon founder (C), "I don't really recall getting much business from LinkedIn that I know of, like direct business". E, "really it just doesn't pick up the the posting".
-- **`someone on the team posting every once in a while`, `a secretary`:** the radon founder, "my secretary tries to post every once in a while".
-- **`sometimes the IT team`:** the carbon credits CEO, "probably being generated by our IT team".
-- **`a marketing person`:** Tony's discovery call, 9 Oct. His marketing manager ran the company LinkedIn (batch 5 notes).
-- **`LinkedIn just isn't their job`:** the side job is the setup in all three (secretary, marketing manager, IT team).
-- **The fix, `every weekday` and `someone has to follow up… until they book a call`:** mirrors the two problem lines, every once in a while and nothing comes from it.
+- **The opening:** Heik's rewrite. Behind it: the radon founder, "my secretary tries to post every once in a while"; the carbon credits CEO, "probably being generated by our IT team"; and Tony's marketing manager (9 Oct).
+- **The belief, `doesn't bring in business for a company like yours`:** D, "LinkedIn hasn't been the channel that we've gotten clients"; the radon founder, "I don't really recall getting much business from LinkedIn that I know of, like direct business".
+- **The bridge, `LinkedIn was never the problem… Nobody was actually running it…`:** the belief shift from rule 164.
 - **The how:** Heik's own lines from Ad 1, word for word.
-- **Proof:** Scott, from 5.1. His before was `mostly reposts of company articles and product announcements`, so he hadn't really run LinkedIn either.
-- **Key phrase:** "every once in a while" in the hook, the body and the CTA, against `every weekday` in the fix, the how and the CTA.
+- **Proof:** Scott, from 5.1. His before was `mostly reposts of company articles and product announcements`.

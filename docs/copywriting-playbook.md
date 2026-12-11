@@ -1,6 +1,6 @@
 # Sol Twenty ad copywriting playbook
 
-11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (165 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
+11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (166 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
 
 ---
 
@@ -85,6 +85,7 @@ First line is the biggest proof, with the targeting words in it. Then stack resu
 - **Full spoken sentences with a subject.** "At the start, you sit down with us for about an hour…", not "One hour with you at the start…" (147).
 - **No signposts or step labels in casual ads.** "Here's how it works, step by step… Step one…" is a hard cut. Let each step hand to the next ("It starts with…", "From there…", "And once…") (149). Phases or steps are fine in a VSL walkthrough (109, 116).
 - **Bridges come from the last line's own words.** "You stand out pretty fast" → "The only hard part is actually showing up every day while you're running a company…" (148). A connector picks up the line right before it (106).
+- **A connection answers the line before and names what the next line points to.** "That's a full-time job" needs the work named right before it ("Running it means posting every weekday… And following up with everyone who engages until they book a call…"). Say the obvious outcome bluntly right after their setup ("So OBVIOUSLY it's not gonna get you any clients."), then the why (166).
 - **A key word runs through the ad.** Hook, handoff and CTA share it ("pipeline", "find", "every day") (45, 63, 64).
 - **Never cut a question from its answer** (44). "Not only… But…" builds are rhythm, not filler (43).
 - **No fragment stacks.** "No writing, no filming, no chasing leads…" reads as AI (114).
