@@ -1,6 +1,6 @@
 # Sol Twenty ad copywriting playbook
 
-11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (161 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
+11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (162 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
 
 ---
 
@@ -76,6 +76,7 @@ First line is the biggest proof, with the targeting words in it. Then stack resu
 ## 4. Flow and line style
 
 - **The pen never leaves the paper.** No line ends in a stop the next line has to restart from. End lines open: on "…", on a question the next line answers, or on a clause the next line finishes (48).
+- **Layout: line, empty line, line, empty line.** Every script line stands alone with an empty line after it, hook to CTA. No stanzas (162).
 - **"…" only at the end of a line,** to carry one sentence onto the next. Never inside a line (54). Heik's own lines keep his punctuation.
 - **Spoken connectors.** "I mean…", "Look…", "Sure,", "But really…", "Now…", "So…", "And when…", "gonna", "that's it" (34, 35, 147).
 - **Full spoken sentences with a subject.** "At the start, you sit down with us for about an hour…", not "One hour with you at the start…" (147).

@@ -16,35 +16,44 @@ v2, after Heik's note "good but too long, and also i need more engaging hooks". 
 
 ### Hooks (pick one)
 
+Layout: one line, then an empty line, every line (162).
+
 **A. Result first, from a real call**
 ```
 A B2B founder told me on a call they couldn't remember any business LinkedIn had ever brought them…
+
 And the reason was simple…
+
 Their secretary posts on it every once in a while…
 ```
 
 **B. "Stop… No, seriously"**
 ```
 B2B founders, stop letting someone on your team post on your LinkedIn every once in a while…
+
 No, seriously…
+
 Because that's not how LinkedIn brings in clients…
 ```
 
 **C. Open loop (the body closes it two lines later)**
 ```
 If someone on your team posts on your B2B company's LinkedIn every once in a while…
+
 Those posts are going out under the wrong name…
 ```
 
 **D. "If I ran a B2B company"**
 ```
 If I ran a B2B company and someone on my team posted on our LinkedIn every once in a while…
+
 I'd take it off their plate tomorrow…
 ```
 
 **E. A take**
 ```
 It's wild how many B2B founders have someone on the team posting on LinkedIn every once in a while…
+
 And haven't even looked at what goes out…
 ```
 
@@ -52,20 +61,29 @@ And haven't even looked at what goes out…
 
 ```
 And that's not a knock on the team…
+
 It goes out as the company, even though your clients sign because of you…
+
 And it goes out every once in a while, because LinkedIn isn't their job…
 
 But at my company Influx, LinkedIn is our whole job…
+
 At the start, you sit down with us for about an hour so we get your stories and how you talk…
+
 Then we rebuild your whole profile, write and post for you every weekday, in your voice…
+
 And our team handles your DMs and books the qualified calls straight into your calendar.
+
 You spend about 10 minutes a month looking over your posts… that's it.
 
 That's how Scott, who runs an IT consulting firm, went from mostly company reposts…
+
 To 34 booked calls and $120,000 in 12 weeks.
 
 So if someone on your team posts on your LinkedIn every once in a while…
+
 Click below and I'll show you how we'd grow your LinkedIn brand…
+
 AND get you 30 qualified calls booked in the next 90 days on the backend.
 ```
 
