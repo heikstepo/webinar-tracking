@@ -1,6 +1,6 @@
 # Sol Twenty ad copywriting playbook
 
-11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (157 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
+11 Dec 2026. How we write ads, pulled from everything Heik has corrected so far (158 logged rules in `docs/influx-ads/influx-copy-rules.html`), the winners (Influx 4.2 and 7.1), his own rewrites, and the reference scripts (Iron, PM Revolution, Ecom MBA). I follow this on every piece of copy. Rule numbers in brackets point to the log.
 
 ---
 
@@ -21,6 +21,7 @@ If a line is clever but stops the voice, it goes.
 - **One ad, one idea.** Write the idea in one line before the script. Anything that doesn't serve it goes, even if it's true (61). Each ad in a set gets its own idea, its own hook type, its own body shape and its own CTA tie-back (15, 21).
 - **Read the brief of the creative.** If it says "Alex's own LinkedIn proof", that leads (85).
 - **New direction = ideas first.** When Heik asks for new angles or a new style, give the angles as a short list and wait for his pick before scripting (145).
+- **New ICP or target = research first.** Read what the prospects say on the calls, then map their beliefs, how they think and what they tried and why it failed, all from verbatim quotes. No angles until he has seen it and asks (158).
 - **Check congruency.** What the ad promises must be what the VSL, the FAQs, the emails and the sales call deliver (calls vs leads, who handles DMs, real time per week). One off-message step costs show rate and trust.
 
 ---
