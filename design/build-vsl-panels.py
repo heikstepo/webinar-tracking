@@ -582,11 +582,9 @@ SLIDES = [
     ('paid-ads-buildout', 'Paid ads buildout', '''
   <p class="art" style="margin-bottom:28px"><span class="tag">Paid ads engine</span></p>
   <div class="gcards">
-    <div class="gcard gcard--wide"><h4>Growth strategy</h4><ul>
-      <li>Market positioning</li><li>Offer development</li><li>Pricing input</li>
-      <li>Promotion planning</li><li>Conversion strategy</li></ul></div>
     <div class="gcard gcard--wide"><h4>Paid advertising strategy and management</h4><ul>
-      <li>Ad scripts</li><li>Creative direction</li><li>Account setup</li>
+      <li>Market positioning &amp; messaging</li><li>Offer development</li>
+      <li>Ad scripts</li><li>Creative format instructions</li><li>Account setup</li>
       <li>Campaigns</li><li>Pixels</li><li>Tracking</li>
       <li>Launch preparation</li><li>Testing</li><li>Optimization</li></ul></div>
   </div>
