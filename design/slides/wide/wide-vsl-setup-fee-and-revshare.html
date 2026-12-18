@@ -149,20 +149,35 @@
             font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--ink); }
 .gcard--wide { grid-column: span 2; }
 
-/* The everything card: the funnel's named groups kept as groups, flowing in
-   the same two columns the rest of the deck's cards use, rather than
-   flattened into one wall of bullets. */
-.gcols { columns: 2; column-gap: 30px; }
-.gset { break-inside: avoid; margin: 0 0 16px; }
-.gset:last-child { margin-bottom: 0; }
-.gset p { margin: 0 0 7px; font-size: 14px; font-weight: 700;
-          letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
-.gset ul { margin: 0; padding: 0; list-style: none; }
-.gcard--wide > ul { columns: 2; column-gap: 30px; }
-.gcard--wide li { break-inside: avoid; }
-.gcard li:last-child { margin-bottom: 0; }
-.gcard li::before { content: ""; position: absolute; left: 0; top: 9px;
-                    width: 7px; height: 7px; border-radius: 50%; background: #B9CFEC; }
+/* The partnership slide: the two figures are the slide, each one leading the
+   sentence it belongs to, with everything being built listed down the margin
+   at a size meant to be weighed rather than read. No boxes: a rule between
+   the terms is enough to keep them apart. */
+.ps { display: flex; align-items: stretch; gap: 36px; text-align: left; }
+.ps__main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+.ps__h { margin: 0 0 34px; font-size: 31px; font-weight: 600;
+         letter-spacing: -0.022em; line-height: 1.18; color: var(--ink); }
+
+.ps__term + .ps__term { margin-top: 28px; padding-top: 28px;
+                        border-top: 1px solid var(--hairline); }
+.ps__k { margin: 0 0 10px; font-size: 15px; font-weight: 700;
+         letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
+.ps__p { margin: 0; font-size: 20px; font-weight: 500; line-height: 1.5;
+         color: var(--ink-2); }
+.ps__fig { font-size: 44px; font-weight: 700; letter-spacing: -0.03em;
+           color: var(--ink); }
+
+.ps__side { flex: none; width: 234px; padding-left: 34px;
+            border-left: 1px solid var(--hairline); }
+.ps__sk { margin: 0 0 9px; font-size: 13px; font-weight: 700;
+          letter-spacing: 0.07em; text-transform: uppercase; color: var(--blue); }
+.ps__sl { margin: 0 0 18px; padding: 0; list-style: none; }
+.ps__sl:last-child { margin-bottom: 0; }
+.ps__sl li { position: relative; padding-left: 14px; margin-bottom: 5px;
+             font-size: 12.5px; font-weight: 500; line-height: 1.32; color: var(--ink-3); }
+.ps__sl li::before { content: ""; position: absolute; left: 0; top: 6px;
+                     width: 5px; height: 5px; border-radius: 50%; background: #C8D4E4; }
 
 .tag { display: inline-block; padding: 9px 22px; border-radius: 999px;
        background: #E4EFFD; color: var(--blue);
@@ -188,18 +203,11 @@
 
 .hero { margin: 0; font-size: 96px; font-weight: 600; line-height: 1;
         letter-spacing: -0.03em; color: var(--ink); }
-
-/* Auto-fit: see fit-wide.py. The box keeps the panel's text column width so
-   nothing reflows, and scales about its centre so the slide's own centring
-   still places it. Scale is written in per slide. */
-.fit { display: flex; flex-direction: column; align-items: center;
-       justify-content: center; width: 680px; transform: scale(2.0); }
 </style>
 </head>
 <body>
 
 <section class="slide slide--center slide--mid">
-<div class="fit">
 
   <div class="duo">
     <div><h4>A credited setup fee</h4><p>Credited, not charged upfront.</p></div>
@@ -209,7 +217,6 @@
     For the first six months, extendable from there.
   </p>
 
-</div>
 </section>
 
 </body>

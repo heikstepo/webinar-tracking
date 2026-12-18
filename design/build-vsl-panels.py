@@ -159,20 +159,35 @@ HEAD = '''<!doctype html>
             font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--ink); }
 .gcard--wide { grid-column: span 2; }
 
-/* The everything card: the funnel's named groups kept as groups, flowing in
-   the same two columns the rest of the deck's cards use, rather than
-   flattened into one wall of bullets. */
-.gcols { columns: 2; column-gap: 30px; }
-.gset { break-inside: avoid; margin: 0 0 16px; }
-.gset:last-child { margin-bottom: 0; }
-.gset p { margin: 0 0 7px; font-size: 14px; font-weight: 700;
-          letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
-.gset ul { margin: 0; padding: 0; list-style: none; }
-.gcard--wide > ul { columns: 2; column-gap: 30px; }
-.gcard--wide li { break-inside: avoid; }
-.gcard li:last-child { margin-bottom: 0; }
-.gcard li::before { content: ""; position: absolute; left: 0; top: 9px;
-                    width: 7px; height: 7px; border-radius: 50%; background: #B9CFEC; }
+/* The partnership slide: the two figures are the slide, each one leading the
+   sentence it belongs to, with everything being built listed down the margin
+   at a size meant to be weighed rather than read. No boxes: a rule between
+   the terms is enough to keep them apart. */
+.ps { display: flex; align-items: stretch; gap: 36px; text-align: left; }
+.ps__main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+.ps__h { margin: 0 0 34px; font-size: 31px; font-weight: 600;
+         letter-spacing: -0.022em; line-height: 1.18; color: var(--ink); }
+
+.ps__term + .ps__term { margin-top: 28px; padding-top: 28px;
+                        border-top: 1px solid var(--hairline); }
+.ps__k { margin: 0 0 10px; font-size: 15px; font-weight: 700;
+         letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
+.ps__p { margin: 0; font-size: 20px; font-weight: 500; line-height: 1.5;
+         color: var(--ink-2); }
+.ps__fig { font-size: 44px; font-weight: 700; letter-spacing: -0.03em;
+           color: var(--ink); }
+
+.ps__side { flex: none; width: 234px; padding-left: 34px;
+            border-left: 1px solid var(--hairline); }
+.ps__sk { margin: 0 0 9px; font-size: 13px; font-weight: 700;
+          letter-spacing: 0.07em; text-transform: uppercase; color: var(--blue); }
+.ps__sl { margin: 0 0 18px; padding: 0; list-style: none; }
+.ps__sl:last-child { margin-bottom: 0; }
+.ps__sl li { position: relative; padding-left: 14px; margin-bottom: 5px;
+             font-size: 12.5px; font-weight: 500; line-height: 1.32; color: var(--ink-3); }
+.ps__sl li::before { content: ""; position: absolute; left: 0; top: 6px;
+                     width: 5px; height: 5px; border-radius: 50%; background: #C8D4E4; }
 
 .tag { display: inline-block; padding: 9px 22px; border-radius: 999px;
        background: #E4EFFD; color: var(--blue);
@@ -215,6 +230,19 @@ FOOT = '''
 
 PERSON = ('<svg viewBox="0 0 62 62"><circle cx="31" cy="20" r="10"/>'
           '<path d="M11 52 C 11 39.5, 19.5 33, 31 33 C 42.5 33, 51 39.5, 51 52"/></svg>')
+
+from deliverables import ADS, FUNNEL_FLAT, SALES        # noqa: E402
+
+
+def _li(xs):
+    return ''.join('<li>%s</li>' % x for x in xs)
+
+
+def margin(sections):
+    """The deliverables down the side of the partnership slide."""
+    return '\n'.join('      <p class="ps__sk">%s</p>\n      <ul class="ps__sl">%s</ul>'
+                     % (head, _li(xs)) for head, xs in sections)
+
 
 SLIDES = [
     # 1 — the section opens. One line, nothing else.
@@ -599,34 +627,7 @@ SLIDES = [
   </div>
 '''),
 
-    # 29 — the whole build on one board: what runs the traffic, what the
-    #      traffic lands in, and who picks up the phone. Three columns inside
-    #      each card, and the funnel keeps its named groups so the longest of
-    #      the three lists is still read in parts.
-    ('all-three-sides', 'Paid Ads, VSL Funnel, Sales', '''
-  <div class="gcards">
-    <div class="gcard gcard--wide"><h4>Paid Ads</h4><ul>
-      <li>Market positioning &amp; messaging</li><li>Offer development</li>
-      <li>Ad scripts</li><li>Creative format instructions</li>
-      <li>Account setup</li><li>Campaigns</li>
-      <li>Pixels</li><li>Tracking</li>
-      <li>Launch preparation</li><li>Testing</li>
-      <li>Optimization</li></ul></div>
-    <div class="gcard gcard--wide"><h4>VSL Funnel</h4>
-      <div class="gcols">
-      <div class="gset"><p>The page</p><ul><li>VSL landing page</li><li>VSL script</li></ul></div>
-      <div class="gset"><p>The booking</p><ul><li>Application</li><li>Booking automations</li></ul></div>
-      <div class="gset"><p>The thank you page</p><ul><li>Thank you page setup</li><li>Thank you video</li><li>FAQ videos</li><li>More sales assets</li></ul></div>
-      <div class="gset"><p>The post booking process</p><ul><li>15 to 20 long form pre call emails</li><li>Pre call SMS sequences</li><li>Pre call sales assets</li><li>Pre call videos</li></ul></div>
-      <div class="gset"><p>The tech</p><ul><li>Entire tech integrations</li><li>All the automations</li><li>Every tool connected</li><li>Nothing for you to worry about</li></ul></div>
-      </div>
-    </div>
-    <div class="gcard gcard--wide"><h4>Sales</h4><ul>
-      <li>Sales team recruiting</li><li>Sales team training</li></ul></div>
-  </div>
-'''),
-
-    # 30 — the fourteen days again. The strip leads this time and the number is
+    # 29 — the fourteen days again. The strip leads this time and the number is
     #      the caption, so the callback is not a copy of slide 15.
     ('all-within-14-days', 'All within 14 days', '''
   <div class="days" style="margin-bottom:40px">
@@ -639,7 +640,7 @@ SLIDES = [
   <p class="big" style="font-size:50px">All of this happens<br>in the first 14 days<br>of working together.</p>
 '''),
 
-    # 31 — the contrast, drawn as two halves of one column. One line of work
+    # 30 — the contrast, drawn as two halves of one column. One line of work
     #      above the rule, thirteen chips below it. The wrap does the arguing.
     ('your-involvement', 'Your involvement', '''
   <div class="vs">
@@ -672,7 +673,7 @@ SLIDES = [
   </div>
 '''),
 
-    # 32 — the thing we are not doing, struck, then what is actually happening.
+    # 31 — the thing we are not doing, struck, then what is actually happening.
     ('not-just-the-launch', 'Not just the launch', '''
   <p class="say" style="font-size:32px; color:var(--ink-3); max-width:620px;
                         text-decoration:line-through; text-decoration-color:#C3C9D1;
@@ -682,7 +683,7 @@ SLIDES = [
   <p class="big" style="margin-top:44px; font-size:50px">This is all<br>just the launch.</p>
 '''),
 
-    # 33 — alignment drawn as two paths becoming one, because the sentence is
+    # 32 — alignment drawn as two paths becoming one, because the sentence is
     #      about incentives pointing the same way.
     ('same-goal', 'Aligned on the same goal', '''
   <div class="art">
@@ -703,7 +704,7 @@ SLIDES = [
   </p>
 '''),
 
-    # 34 — a loop, because every item on it is a thing that keeps happening.
+    # 33 — a loop, because every item on it is a thing that keeps happening.
     ('continuous-iteration', 'Continuous iteration', '''
   <div class="art">
     <svg viewBox="0 0 90 90" width="90" height="90" fill="none" aria-hidden="true">
@@ -751,11 +752,41 @@ SLIDES = [
   </p>
 '''),
 
-    # 35 — section opener for the money part.
+    # 34 — section opener for the money part.
     ('the-pricing-structure', 'The pricing structure', '''
   <p class="art" style="margin-bottom:32px"><span class="tag">Pricing</span></p>
   <p class="big" style="font-size:52px">Here&rsquo;s the exact<br>pricing structure.</p>
 '''),
+
+    # 35 — the terms, with everything being built listed down the margin, so
+    #      the two numbers are read against the work rather than on their own.
+    #      No boxes: the figures are the slide, and the rest of each sentence
+    #      runs on from them at reading size.
+    ('partnership-structure', 'Partnership structure', '''
+  <div class="ps">
+
+    <div class="ps__main">
+      <h2 class="ps__h">Try Creatorly X Sol Twenty Partnership&nbsp;Structure:</h2>
+
+      <div class="ps__term">
+        <p class="ps__k">Deferred Setup Fee</p>
+        <p class="ps__p"><span class="ps__fig">$10,000 USD</span>, payable only from
+          cash collected from sales through systems Sol Twenty builds or manages</p>
+      </div>
+
+      <div class="ps__term">
+        <p class="ps__k">Ongoing Compensation</p>
+        <p class="ps__p"><span class="ps__fig">15%%</span> of qualifying cash collected
+          minus qualifying ad spend; sales commissions are not deducted.</p>
+      </div>
+    </div>
+
+    <aside class="ps__side">
+%s
+    </aside>
+
+  </div>
+''' % margin([('Paid Ads', ADS), ('VSL Funnel', FUNNEL_FLAT), ('Sales', SALES)])),
 
     # 36 — the offer restated, same shape as the standalone offer panel so it
     #      lands as the thing they have already been shown.

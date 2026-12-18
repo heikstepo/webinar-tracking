@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paid Ads, VSL Funnel, Sales</title>
+<link rel="stylesheet" href="../../4pi.css">
+<link rel="stylesheet" href="../../voice-quiet.css">
+<style>
+/* ============================================================================
+   See build-deliverables-board.py. Three columns, the middle one wide enough
+   to hold the funnel's five groups in two columns of its own.
+
+   Class names are prefixed db; neither shared sheet uses them.
+   ========================================================================= */
+@page { size: 1920px 1080px; margin: 0; }
+
+.slide { width: 1920px; height: 1080px; padding: 90px 110px; background: var(--ground); }
+
+.db {
+  display: grid; grid-template-columns: 470px 700px 470px; gap: 30px;
+  align-items: start; text-align: left;
+}
+
+.db__card {
+  background: var(--surface); border: 1px solid var(--hairline);
+  border-radius: 24px; padding: 34px 36px 38px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.db__h {
+  margin: 0 0 22px;
+  font-size: 32px; font-weight: 600; letter-spacing: -0.014em; color: var(--blue);
+}
+
+.db__l { margin: 0; padding: 0; list-style: none; }
+.db__l li {
+  position: relative; padding-left: 26px; margin-bottom: 14px;
+  font-size: 22px; font-weight: 500; line-height: 1.3; color: var(--ink);
+}
+.db__l li:last-child { margin-bottom: 0; }
+.db__l li::before {
+  content: ""; position: absolute; left: 0; top: 11px;
+  width: 9px; height: 9px; border-radius: 50%; background: #B9CFEC;
+}
+
+/* the funnel's groups, two to a row inside the middle column */
+.db__cols { columns: 2; column-gap: 34px; }
+.db__set { break-inside: avoid; margin: 0 0 24px; }
+.db__set:last-child { margin-bottom: 0; }
+.db__k {
+  margin: 0 0 12px;
+  font-size: 17px; font-weight: 700; letter-spacing: 0.07em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+</style>
+</head>
+<body>
+
+<!-- no-autofit: its own canvas, not a panel. -->
+<section class="slide slide--center slide--mid">
+
+  <div class="db">
+    <div class="db__card">
+      <h2 class="db__h">Paid Ads</h2>
+      <ul class="db__l"><li>Market positioning &amp; messaging</li><li>Offer development</li><li>Ad scripts</li><li>Creative format instructions</li><li>Account setup</li><li>Campaigns</li><li>Pixels</li><li>Tracking</li><li>Launch preparation</li><li>Testing</li><li>Optimization</li></ul>
+    </div>
+    <div class="db__card">
+      <h2 class="db__h">VSL Funnel</h2>
+      <div class="db__cols"><div class="db__set"><p class="db__k">The page</p><ul class="db__l"><li>VSL landing page</li><li>VSL script</li></ul></div><div class="db__set"><p class="db__k">The booking</p><ul class="db__l"><li>Application</li><li>Booking automations</li></ul></div><div class="db__set"><p class="db__k">The thank you page</p><ul class="db__l"><li>Thank you page setup</li><li>Thank you video</li><li>FAQ videos</li><li>More sales assets</li></ul></div><div class="db__set"><p class="db__k">The post booking process</p><ul class="db__l"><li>15 to 20 long form pre call emails</li><li>Pre call SMS sequences</li><li>Pre call sales assets</li><li>Pre call videos</li></ul></div><div class="db__set"><p class="db__k">The tech</p><ul class="db__l"><li>Entire tech integrations</li><li>All the automations</li><li>Every tool connected</li><li>Nothing for you to worry about</li></ul></div></div>
+    </div>
+    <div class="db__card">
+      <h2 class="db__h">Sales</h2>
+      <ul class="db__l"><li>Sales team recruiting</li><li>Sales team training</li></ul>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
