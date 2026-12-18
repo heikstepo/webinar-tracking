@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""One ad account, two offers: where a lead goes depends on whether it
+"""Two ad streams, two offers, and the creators that feed both.
 
-    Meta Ads ---- Qualified ----> DFY UGC offer
-             \\--- Unqualified --> DWY Consulting
+    Meta Ads ---- Qualified -----> DFY UGC offer
+             \\--- Unqualified ---> DWY Consulting
 
-No headline: the diagram is the sentence. The qualified branch carries the
-accent, the other one does not, so the split reads before either label does.
+    Meta Ads ---> UGC Creator Info Offer ---- creator sourcing ---> both
+
+The lead flow is solid: the accent for the qualified branch, the deck's
+hairline grey for the other. Creator sourcing is dashed, because it is supply
+rather than demand, and that is also what lets the one crossing in the middle
+of the board read as two separate things rather than a knot.
 
     ./build-lead-split.py    writes slides/wide/wide-lead-split.html
 """
@@ -24,49 +28,79 @@ def logo(slug):
 
 META_BOX, META = logo('meta')
 
-SW, SH = 1700, 680            # the stage
+SW, SH = 1700, 840            # the stage
+TRUNK = 1660                  # the sourcing line turns up the right margin
 
-SRC_W, SRC_H = 430, 280       # the ad account
-DST_W, DST_H = 600, 250       # the two offers
-DST_X = 1100
-SRC_Y = SH / 2                # the trunk's centre line
-TOP_Y, BOT_Y = 145, 535       # the two branches' centre lines
+# (x, centre y, w, h). The two offers stand in one column, the creator offer
+# sits a row below the ads that feed it, and nothing has to cross a box: the
+# sourcing line to the top offer turns up out of the creator box and comes in
+# under the qualified one.
+META_A = (0, 170, 340, 190)
+META_B = (0, 710, 340, 190)
+UGC = (470, 710, 420, 190)
+DFY = (1140, 170, 440, 200)
+DWY = (1140, 480, 440, 200)
 
 
 # ------------------------------------------------------------- connectors --
-def tip(x, y, cls):
-    return ('<g transform="translate(%.1f %.1f)">'
-            '<path class="tip %s" d="M0 0 L -26 -10 L -26 10 Z"/></g>' % (x, y, cls))
+def tip(x, y, cls, a=0):
+    return ('<g transform="translate(%.1f %.1f) rotate(%g)">'
+            '<path class="tip %s" d="M0 0 L -26 -10 L -26 10 Z"/></g>' % (x, y, a, cls))
 
 
 def bend(x1, y1, x2, y2, cls):
-    """Leaves and arrives horizontally, so both heads are level with the box
-    they point at however far the branch travels."""
+    """Leaves and arrives horizontally, so the head is level with the box it
+    points at however far the branch travels."""
     dx = (x2 - x1) * 0.5
     return ('<path class="flow %s" d="M%.1f %.1f C %.1f %.1f, %.1f %.1f, %.1f %.1f"/>'
             % (cls, x1, y1, x1 + dx, y1, x2 - dx, y2, x2 - 26, y2) + tip(x2, y2, cls))
 
 
-def midpoint(x1, y1, x2, y2):
-    """Where to hang the label: the cubic above, at t = 0.5."""
+def straight(x1, x2, y, cls):
+    return ('<path class="flow %s" d="M%.1f %.1f H %.1f"/>' % (cls, x1, y, x2 - 26)
+            + tip(x2, y, cls))
+
+
+def manifold(x1, y1, trunk, ports, cls, r=22):
+    """One line out of the creator offer that runs under the board, turns up
+    the right margin and comes back into the far side of both offers. A bus
+    rather than a bundle of curves, and out of everything else's way: it
+    crosses nothing, which is why it is drawn on the outside."""
+    top = min(ports, key=lambda q: q[1])
+    out = ['<path class="flow %s" d="M%.1f %.1f H %.1f Q %.1f %.1f %.1f %.1f '
+           'V %.1f Q %.1f %.1f %.1f %.1f H %.1f"/>'
+           % (cls, x1, y1, trunk - r, trunk, y1, trunk, y1 - r,
+              top[1] + r, trunk, top[1], trunk - r, top[1], top[0] + 26)]
+    for x2, y2 in ports:
+        if (x2, y2) != top:
+            out.append('<path class="flow %s" d="M%.1f %.1f H %.1f"/>'
+                       % (cls, trunk, y2, x2 + 26))
+            out.append('<circle class="node %s" cx="%.1f" cy="%.1f" r="7"/>'
+                       % (cls, trunk, y2))
+        out.append(tip(x2, y2, cls, 180))
+    return out
+
+
+def mid_bend(x1, y1, x2, y2):
     dx = (x2 - x1) * 0.5
     return ((x1 + 3 * (x1 + dx) + 3 * (x2 - dx) + x2) / 8,
             (y1 + 3 * y1 + 3 * y2 + y2) / 8)
+
+
+
 
 
 TPL = '''<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Meta Ads, two offers</title>
+<title>Two ad streams, two offers</title>
 <link rel="stylesheet" href="../../4pi.css">
 <link rel="stylesheet" href="../../voice-quiet.css">
 <style>
 /* ============================================================================
-   See build-lead-split.py. One source, two destinations, and the only thing
-   that differs between the branches is the accent: the qualified one is drawn
-   in it, the other is drawn in the hairline grey the rest of the deck uses
-   for a path that is still a path.
+   See build-lead-split.py. Lead flow solid, creator sourcing dashed, and one
+   accent reserved for the branch that matters.
 
    Class names are prefixed sp; neither shared sheet uses them.
    ========================================================================= */
@@ -83,8 +117,11 @@ TPL = '''<!doctype html>
 .sp__wires .flow { fill: none; stroke-width: 3.4; stroke-linecap: round; }
 .sp__wires .quiet { stroke: #B6C2D0; }
 .sp__wires .lead  { stroke: var(--blue); }
+.sp__wires .feed  { stroke: #9FB0C4; stroke-dasharray: 13 11; }
 .sp__wires .tip.quiet { fill: #B6C2D0; stroke: none; }
 .sp__wires .tip.lead  { fill: var(--blue); stroke: none; }
+.sp__wires .tip.feed  { fill: #9FB0C4; stroke: none; stroke-dasharray: none; }
+.sp__wires .node.feed { fill: #9FB0C4; stroke: none; stroke-dasharray: none; }
 
 .sp__box {
   position: absolute; box-sizing: border-box;
@@ -95,22 +132,24 @@ TPL = '''<!doctype html>
 .sp__box--lead { border: 3px solid var(--blue); }
 
 .sp__t {
-  margin: 0; padding: 0 22px; text-align: center;
-  font-size: 39px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.16;
+  margin: 0; padding: 0 24px; text-align: center;
+  font-size: 37px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.16;
   color: var(--ink);
 }
-.sp__mark { display: block; width: 70px; height: 70px; margin-bottom: 22px;
+.sp__mark { display: block; width: 66px; height: 66px; margin-bottom: 20px;
             fill: var(--ink); }
 
 /* The label rides the wire, on the ground colour rather than on white, so it
    reads as part of the line and not as a third box. */
 .sp__tag {
   position: absolute; transform: translate(-50%, -50%);
-  padding: 11px 26px; border-radius: 999px;
-  font-size: 27px; font-weight: 600; letter-spacing: -0.006em; white-space: nowrap;
+  padding: 10px 24px; border-radius: 999px;
+  font-size: 25px; font-weight: 600; letter-spacing: -0.006em; white-space: nowrap;
 }
 .sp__tag--lead  { background: #E4EFFD; color: #11467F; }
 .sp__tag--quiet { background: #E8ECF1; color: var(--ink-2); }
+.sp__tag--feed  { background: #E8ECF1; color: var(--ink-3); font-size: 22px;
+                  padding: 8px 20px; }
 </style>
 </head>
 <body>
@@ -150,12 +189,13 @@ def _check_class_collisions():
 _check_class_collisions()
 
 
-def box(x, y, w, h, title, cls='', mark=False):
+def box(spec, title, cls='', mark=False):
+    x, cy, w, h = spec
     m = ('<svg class="sp__mark" viewBox="%s" aria-hidden="true">%s</svg>'
          % (META_BOX, META)) if mark else ''
     return ('<div class="sp__box%s" style="left:%gpx; top:%gpx; width:%gpx; '
             'height:%gpx">%s<p class="sp__t">%s</p></div>'
-            % (cls, x, y - h / 2, w, h, m, title))
+            % (cls, x, cy - h / 2, w, h, m, title))
 
 
 def tag(x, y, text, cls):
@@ -163,16 +203,58 @@ def tag(x, y, text, cls):
             % (cls, x, y, text))
 
 
-branches = [(TOP_Y, 'Qualified', 'DFY UGC offer', 'lead'),
-            (BOT_Y, 'Unqualified', 'DWY Consulting', 'quiet')]
+def right(spec):
+    x, cy, w, _ = spec
+    return x + w, cy
 
-wires, parts = [], [box(0, SRC_Y, SRC_W, SRC_H, 'Meta Ads', mark=True)]
-for y, label, dest, kind in branches:
-    wires.append(bend(SRC_W, SRC_Y, DST_X, y, kind))
-    mx, my = midpoint(SRC_W, SRC_Y, DST_X, y)
-    parts.append(tag(mx, my, label, kind))
-    parts.append(box(DST_X, y, DST_W, DST_H, dest,
-                     ' sp__box--lead' if kind == 'lead' else ''))
+
+def left(spec):
+    return spec[0], spec[1]
+
+
+def top(spec):
+    x, cy, w, h = spec
+    return x + w * 0.78, cy - h / 2
+
+
+def port(spec, share):
+    """A point down a box's left edge, so two arrows can arrive at one box
+    without landing on each other."""
+    x, cy, _, h = spec
+    return x, cy + h * share
+
+
+def port_right(spec, share):
+    x, cy, w, h = spec
+    return x + w, cy + h * share
+
+
+parts = [
+    box(META_A, 'Meta Ads', mark=True),
+    box(META_B, 'Meta Ads', mark=True),
+    box(UGC, 'UGC Creator<br>Info Offer'),
+    box(DFY, 'DFY UGC offer', ' sp__box--lead'),
+    box(DWY, 'DWY Consulting'),
+]
+wires = []
+
+# the lead flow out of the first stream, into the upper half of each offer
+for dest, label, kind in ((DFY, 'Qualified', 'lead'),
+                          (DWY, 'Unqualified', 'quiet')):
+    x1, y1 = right(META_A)
+    x2, y2 = port(dest, -0.24)
+    wires.append(bend(x1, y1, x2, y2, kind))
+    parts.append(tag(*mid_bend(x1, y1, x2, y2), label, kind))
+
+# the second stream, straight into the creator offer
+wires.append(straight(right(META_B)[0], left(UGC)[0], META_B[1], 'quiet'))
+
+# and the creators it sources, up one trunk and into the lower half of both
+# offers. The label sits on the stub before the fork, so it reads for both
+x1, y1 = right(UGC)
+wires += manifold(x1, y1, TRUNK,
+                  [port_right(DFY, 0.24), port_right(DWY, 0.24)], 'feed')
+parts.append(tag((x1 + TRUNK) / 2, y1, 'Creator sourcing', 'feed'))
 
 out = (TPL.replace('__SW__', str(SW)).replace('__SH__', str(SH))
           .replace('__WIRES__', '\n'.join('        ' + w for w in wires))
