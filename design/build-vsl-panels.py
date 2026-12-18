@@ -486,7 +486,7 @@ SLIDES = [
   <p class="art" style="margin-bottom:28px"><span class="tag">VSL funnel</span></p>
   <div class="gcards">
     <div class="gcard"><h4>The page</h4><ul>
-      <li>VSL landing page</li><li>VSL script</li><li>VSL editing</li></ul></div>
+      <li>VSL landing page</li><li>VSL script</li></ul></div>
     <div class="gcard"><h4>The booking</h4><ul>
       <li>Application</li><li>Booking automations</li></ul></div>
     <div class="gcard"><h4>The thank you page</h4><ul>
