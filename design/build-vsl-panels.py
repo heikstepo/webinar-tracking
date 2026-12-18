@@ -158,7 +158,17 @@ HEAD = '''<!doctype html>
 .gcard li { position: relative; padding-left: 18px; margin-bottom: 8px;
             font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--ink); }
 .gcard--wide { grid-column: span 2; }
-.gcard--wide ul { columns: 2; column-gap: 30px; }
+
+/* The everything card: the funnel's named groups kept as groups, flowing in
+   the same two columns the rest of the deck's cards use, rather than
+   flattened into one wall of bullets. */
+.gcols { columns: 2; column-gap: 30px; }
+.gset { break-inside: avoid; margin: 0 0 16px; }
+.gset:last-child { margin-bottom: 0; }
+.gset p { margin: 0 0 7px; font-size: 14px; font-weight: 700;
+          letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.gset ul { margin: 0; padding: 0; list-style: none; }
+.gcard--wide > ul { columns: 2; column-gap: 30px; }
 .gcard--wide li { break-inside: avoid; }
 .gcard li:last-child { margin-bottom: 0; }
 .gcard li::before { content: ""; position: absolute; left: 0; top: 9px;
@@ -494,8 +504,7 @@ SLIDES = [
       <li>FAQ videos</li><li>More sales assets</li></ul></div>
     <div class="gcard"><h4>The post booking process</h4><ul>
       <li>15 to 20 long form pre call emails</li><li>Pre call SMS sequences</li>
-      <li>Pre call sales assets</li><li>Pre call videos</li>
-      <li>Sales team training</li></ul></div>
+      <li>Pre call sales assets</li><li>Pre call videos</li></ul></div>
     <div class="gcard gcard--wide"><h4>The tech</h4><ul>
       <li>Entire tech integrations</li><li>All the automations</li>
       <li>Every tool connected</li><li>Nothing for you to worry about</li></ul></div>
@@ -590,7 +599,34 @@ SLIDES = [
   </div>
 '''),
 
-    # 29 — the fourteen days again. The strip leads this time and the number is
+    # 29 — the whole build on one board: what runs the traffic, what the
+    #      traffic lands in, and who picks up the phone. Three columns inside
+    #      each card, and the funnel keeps its named groups so the longest of
+    #      the three lists is still read in parts.
+    ('all-three-sides', 'Paid Ads, VSL Funnel, Sales', '''
+  <div class="gcards">
+    <div class="gcard gcard--wide"><h4>Paid Ads</h4><ul>
+      <li>Market positioning &amp; messaging</li><li>Offer development</li>
+      <li>Ad scripts</li><li>Creative format instructions</li>
+      <li>Account setup</li><li>Campaigns</li>
+      <li>Pixels</li><li>Tracking</li>
+      <li>Launch preparation</li><li>Testing</li>
+      <li>Optimization</li></ul></div>
+    <div class="gcard gcard--wide"><h4>VSL Funnel</h4>
+      <div class="gcols">
+      <div class="gset"><p>The page</p><ul><li>VSL landing page</li><li>VSL script</li></ul></div>
+      <div class="gset"><p>The booking</p><ul><li>Application</li><li>Booking automations</li></ul></div>
+      <div class="gset"><p>The thank you page</p><ul><li>Thank you page setup</li><li>Thank you video</li><li>FAQ videos</li><li>More sales assets</li></ul></div>
+      <div class="gset"><p>The post booking process</p><ul><li>15 to 20 long form pre call emails</li><li>Pre call SMS sequences</li><li>Pre call sales assets</li><li>Pre call videos</li></ul></div>
+      <div class="gset"><p>The tech</p><ul><li>Entire tech integrations</li><li>All the automations</li><li>Every tool connected</li><li>Nothing for you to worry about</li></ul></div>
+      </div>
+    </div>
+    <div class="gcard gcard--wide"><h4>Sales</h4><ul>
+      <li>Sales team recruiting</li><li>Sales team training</li></ul></div>
+  </div>
+'''),
+
+    # 30 — the fourteen days again. The strip leads this time and the number is
     #      the caption, so the callback is not a copy of slide 15.
     ('all-within-14-days', 'All within 14 days', '''
   <div class="days" style="margin-bottom:40px">
@@ -603,7 +639,7 @@ SLIDES = [
   <p class="big" style="font-size:50px">All of this happens<br>in the first 14 days<br>of working together.</p>
 '''),
 
-    # 30 — the contrast, drawn as two halves of one column. One line of work
+    # 31 — the contrast, drawn as two halves of one column. One line of work
     #      above the rule, thirteen chips below it. The wrap does the arguing.
     ('your-involvement', 'Your involvement', '''
   <div class="vs">
@@ -636,7 +672,7 @@ SLIDES = [
   </div>
 '''),
 
-    # 31 — the thing we are not doing, struck, then what is actually happening.
+    # 32 — the thing we are not doing, struck, then what is actually happening.
     ('not-just-the-launch', 'Not just the launch', '''
   <p class="say" style="font-size:32px; color:var(--ink-3); max-width:620px;
                         text-decoration:line-through; text-decoration-color:#C3C9D1;
@@ -646,7 +682,7 @@ SLIDES = [
   <p class="big" style="margin-top:44px; font-size:50px">This is all<br>just the launch.</p>
 '''),
 
-    # 32 — alignment drawn as two paths becoming one, because the sentence is
+    # 33 — alignment drawn as two paths becoming one, because the sentence is
     #      about incentives pointing the same way.
     ('same-goal', 'Aligned on the same goal', '''
   <div class="art">
@@ -667,7 +703,7 @@ SLIDES = [
   </p>
 '''),
 
-    # 33 — a loop, because every item on it is a thing that keeps happening.
+    # 34 — a loop, because every item on it is a thing that keeps happening.
     ('continuous-iteration', 'Continuous iteration', '''
   <div class="art">
     <svg viewBox="0 0 90 90" width="90" height="90" fill="none" aria-hidden="true">
@@ -715,13 +751,13 @@ SLIDES = [
   </p>
 '''),
 
-    # 34 — section opener for the money part.
+    # 35 — section opener for the money part.
     ('the-pricing-structure', 'The pricing structure', '''
   <p class="art" style="margin-bottom:32px"><span class="tag">Pricing</span></p>
   <p class="big" style="font-size:52px">Here&rsquo;s the exact<br>pricing structure.</p>
 '''),
 
-    # 35 — the offer restated, same shape as the standalone offer panel so it
+    # 36 — the offer restated, same shape as the standalone offer panel so it
     #      lands as the thing they have already been shown.
     ('the-offer-again', 'The offer again', '''
   <p class="lead">Just to revisit the offer</p>
@@ -732,12 +768,12 @@ SLIDES = [
   </p>
 '''),
 
-    # 36 — one quiet line before the numbers.
+    # 37 — one quiet line before the numbers.
     ('pricing-is-simple', 'Pricing is simple', '''
   <p class="big" style="font-size:52px">And the pricing<br>behind it is<br>pretty simple.</p>
 '''),
 
-    # 37 — two components, so two cards, with the term that qualifies both
+    # 38 — two components, so two cards, with the term that qualifies both
     #      sitting under them rather than inside either.
     ('setup-fee-and-revshare', 'Setup fee and revenue share', '''
   <div class="duo">
@@ -749,18 +785,18 @@ SLIDES = [
   </p>
 '''),
 
-    # 38 — the word that needs explaining, and the explanation. The rule sits on
+    # 39 — the word that needs explaining, and the explanation. The rule sits on
     #      the word, not on the sentence.
     ('credited-not-upfront', 'Credited, not upfront', '''
   <p class="lead">I say <span class="say__mark">credited</span> setup fee</p>
   <p class="big" style="font-size:52px">because we don&rsquo;t<br>charge you upfront.</p>
 '''),
-    # 39 — the claim on its own. Nothing to read past it.
+    # 40 — the claim on its own. Nothing to read past it.
     ('no-risk', 'No risk on your end', '''
   <p class="big">There is no risk,<br>literally, on<br>your end.</p>
 '''),
 
-    # 40 — the mechanism, stated once, with the word that carries it marked.
+    # 41 — the mechanism, stated once, with the word that carries it marked.
     ('we-front-the-setup-fee', 'We front the setup fee', '''
   <p class="lead">The way the setup fee works</p>
   <p class="big" style="font-size:50px">We front you<br>the setup fee.</p>
@@ -769,7 +805,7 @@ SLIDES = [
   </p>
 '''),
 
-    # 41 — a number slide. The figure is the whole argument here.
+    # 42 — a number slide. The figure is the whole argument here.
     ('zero-upfront', 'Zero upfront', '''
   <p class="hero">$0</p>
   <p class="say" style="margin-top:26px; font-size:34px">upfront.</p>
@@ -778,7 +814,7 @@ SLIDES = [
   </p>
 '''),
 
-    # 42 — the credit clearing, drawn as a bar that fills. Describing it takes
+    # 43 — the credit clearing, drawn as a bar that fills. Describing it takes
     #      two sentences; showing it takes one glance.
     ('credit-clears', 'The credit clears', '''
   <div class="art">
@@ -790,7 +826,7 @@ SLIDES = [
   </p>
 '''),
 
-    # 43 — a definition, so it is set as the equation it is.
+    # 44 — a definition, so it is set as the equation it is.
     ('gross-revenue-share', 'Gross revenue share', '''
   <p class="lead">Gross revenue share</p>
   <div class="art" style="margin-bottom:34px">
@@ -800,14 +836,14 @@ SLIDES = [
   <p class="sub" style="margin-top:30px; max-width:600px">From there, only the revenue share continues.</p>
 '''),
 
-    # 44 — where it goes, in the accent, since that is the promise.
+    # 45 — where it goes, in the accent, since that is the promise.
     ('scale-together', 'Scale together', '''
   <p class="lead">Working together</p>
   <p class="big" style="font-size:50px">To scale to multiple<br>six and seven figures.</p>
   <p class="sub" style="max-width:600px">Over the next couple of months.</p>
 '''),
 
-    # 45 — a conditional, so the two halves get two weights: the condition
+    # 46 — a conditional, so the two halves get two weights: the condition
     #      quiet, the consequence in full ink.
     ('only-if-you-do', 'We only make money if you do', '''
   <p class="say" style="font-size:36px; color:var(--ink-3); max-width:620px">
@@ -817,7 +853,7 @@ SLIDES = [
   <p class="sub" style="margin-top:34px; max-width:600px">Both aligned on the same goal.</p>
 '''),
 
-    # 46 — the closing tally, deliberately the same shape as the one earlier in
+    # 47 — the closing tally, deliberately the same shape as the one earlier in
     #      the run so it reads as the ledger being settled.
     ('full-clarity', 'Full clarity', '''
   <p class="lead">You now have full clarity on</p>
@@ -828,12 +864,12 @@ SLIDES = [
   </div>
 '''),
 
-    # 47 — the bridge into the ask.
+    # 48 — the bridge into the ask.
     ('if-you-fall-into-this', 'If you fall into this', '''
   <p class="big" style="font-size:50px">So if this offer<br>is for you&hellip;</p>
 '''),
 
-    # 48 — the arrow points down because the thing it points at is literally
+    # 49 — the arrow points down because the thing it points at is literally
     #      below the video.
     ('application-below', 'Application below', '''
   <p class="lead">Below this video</p>
@@ -853,7 +889,7 @@ SLIDES = [
   </div>
 '''),
 
-    # 49 — two moves on the call, so two numbered beats.
+    # 50 — two moves on the call, so two numbered beats.
     ('on-that-call', 'On that call', '''
   <p class="lead">On that call</p>
   <div class="parts">
@@ -871,7 +907,7 @@ SLIDES = [
   </div>
 '''),
 
-    # 50 — if it is a yes, the next two things happen fast, so the window gets
+    # 51 — if it is a yes, the next two things happen fast, so the window gets
     #      the accent rather than a sentence about urgency.
     ('sign-and-start', 'Sign and start', '''
   <p class="lead">If it does</p>
@@ -884,7 +920,7 @@ SLIDES = [
   </p>
 '''),
 
-    # 51 — the softest slide in the run. Grey throughout, because the point is
+    # 52 — the softest slide in the run. Grey throughout, because the point is
     #      that a no costs nothing.
     ('not-a-fit-is-fine', 'Not a fit is fine', '''
   <p class="say" style="font-size:36px; color:var(--ink-2); max-width:640px">
@@ -903,13 +939,13 @@ SLIDES = [
   </p>
 '''),
 
-    # 54 — what happens on the call, in one line.
+    # 55 — what happens on the call, in one line.
     ('everything-on-the-call', 'Everything on the call', '''
   <p class="big" style="font-size:48px">On the call I&rsquo;ll lay out<br>everything you<br>need to know.</p>
   <p class="sub" style="max-width:600px">Then we get to work together.</p>
 '''),
 
-    # 55 — the sign off. Nothing else on it.
+    # 56 — the sign off. Nothing else on it.
     ('see-you-on-that-call', 'See you on that call', '''
   <p class="big">I&rsquo;ll see you<br>on that call.</p>
 '''),

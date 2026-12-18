@@ -148,7 +148,17 @@
 .gcard li { position: relative; padding-left: 18px; margin-bottom: 8px;
             font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--ink); }
 .gcard--wide { grid-column: span 2; }
-.gcard--wide ul { columns: 2; column-gap: 30px; }
+
+/* The everything card: the funnel's named groups kept as groups, flowing in
+   the same two columns the rest of the deck's cards use, rather than
+   flattened into one wall of bullets. */
+.gcols { columns: 2; column-gap: 30px; }
+.gset { break-inside: avoid; margin: 0 0 16px; }
+.gset:last-child { margin-bottom: 0; }
+.gset p { margin: 0 0 7px; font-size: 14px; font-weight: 700;
+          letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.gset ul { margin: 0; padding: 0; list-style: none; }
+.gcard--wide > ul { columns: 2; column-gap: 30px; }
 .gcard--wide li { break-inside: avoid; }
 .gcard li:last-child { margin-bottom: 0; }
 .gcard li::before { content: ""; position: absolute; left: 0; top: 9px;
@@ -196,8 +206,7 @@
       <li>FAQ videos</li><li>More sales assets</li></ul></div>
     <div class="gcard"><h4>The post booking process</h4><ul>
       <li>15 to 20 long form pre call emails</li><li>Pre call SMS sequences</li>
-      <li>Pre call sales assets</li><li>Pre call videos</li>
-      <li>Sales team training</li></ul></div>
+      <li>Pre call sales assets</li><li>Pre call videos</li></ul></div>
     <div class="gcard gcard--wide"><h4>The tech</h4><ul>
       <li>Entire tech integrations</li><li>All the automations</li>
       <li>Every tool connected</li><li>Nothing for you to worry about</li></ul></div>
