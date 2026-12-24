@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Attract &amp; Nurture Ads + BOF Ads</title>
+<link rel="stylesheet" href="../../4pi.css">
+<link rel="stylesheet" href="../../voice-quiet.css">
+<style>
+/* ============================================================================
+   The two halves of the account, set as the sum they are.
+
+   One card per half, the same height whatever each holds, with the plus sign
+   living in the gap between them rather than inside either card: it belongs to
+   both. The two cards are drawn alike, because the line is a sum and neither
+   half outranks the other; the accent goes on the plus and on the pill that
+   names the stages, which is the part a viewer has to decode.
+
+   Class names are prefixed sum; neither shared sheet uses them.
+   ========================================================================= */
+@page { size: 1920px 1080px; margin: 0; }
+
+.slide { width: 1920px; height: 1080px; padding: 90px 110px; background: var(--ground); }
+
+.sum {
+  display: flex; align-items: stretch; justify-content: center; gap: 56px;
+  width: 1700px;
+}
+
+.sum__card {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 72px 64px; border-radius: 34px;
+  background: var(--surface); border: 1px solid var(--hairline);
+  box-shadow: 0 2px 4px rgba(20, 30, 50, 0.04), 0 18px 54px rgba(20, 30, 50, 0.06);
+}
+.sum__t {
+  margin: 0; text-align: center;
+  font-size: 82px; font-weight: 600; letter-spacing: -0.034em; line-height: 1.06;
+  color: var(--ink);
+}
+.sum__s {
+  margin: 26px 0 0; padding: 12px 28px; border-radius: 999px;
+  background: #E4EFFD; color: #11467F;
+  font-size: 38px; font-weight: 600; letter-spacing: -0.012em;
+}
+
+.sum__plus {
+  display: flex; align-items: center;
+  margin: 0; font-size: 92px; font-weight: 600; letter-spacing: -0.02em;
+  color: var(--blue);
+}
+</style>
+</head>
+<body>
+
+<!-- no-autofit: its own canvas, not a panel. -->
+<section class="slide slide--center slide--mid">
+
+  <div class="sum">
+    <div class="sum__card">
+      <p class="sum__t">Attract &amp; Nurture Ads</p>
+      <p class="sum__s">(TOF &amp; MOF)</p>
+    </div>
+
+    <p class="sum__plus">+</p>
+
+    <div class="sum__card">
+      <p class="sum__t">BOF Ads</p>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
