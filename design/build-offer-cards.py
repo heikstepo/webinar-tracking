@@ -19,9 +19,9 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 # (slug, eyebrow, title, [(type, label, note)], small note under the list)
 CARDS = [
     ('offer-week-1', 'Week 1', 'Audit, Research + Angles', [
-        ('dfy', 'Full market research', ''),
-        ('dfy', 'First campaign&rsquo;s angles + which ads to write', ''),
-        ('dfy', 'Ad account + funnel review Loom',
+        ('dfy', 'DFY market research', ''),
+        ('dfy', 'DFY first campaign&rsquo;s angles + which ads to run', ''),
+        ('dfy', 'DFY ad account + funnel review Loom',
          'if you&rsquo;re already running ads'),
         ('support', '1h onboarding / audit call', ''),
         ('tools', 'Access to everything from day 1', ''),
@@ -35,7 +35,7 @@ CARDS = [
     ], 'Launch as soon as your part is done'),
 
     ('offer-week-4-90', 'Week 4 to Day 90', 'Optimize + Scale', [
-        ('dfy', 'Weekly ad account + funnel review Loom',
+        ('dfy', 'DFY weekly ad account + funnel review Loom',
          'what to turn off, what to scale, what to test next'),
         ('plain', 'Test new ads and angles', ''),
         ('plain', 'Fix one funnel step at a time', ''),
@@ -45,13 +45,12 @@ CARDS = [
 
     ('offer-weekly', 'Every week', 'For the full 90 days', [
         ('support', 'Weekly 1 on 1 call', ''),
-        ('support', 'Weekly group consulting call', ''),
         ('support', 'DM access, same-day replies Mon-Fri', ''),
         ('support', 'Loom replies', ''),
     ], ''),
 
     ('offer-library', 'Templates + tools', 'Access to everything from day 1', [
-        ('tools', '14 course modules', ''),
+        ('tools', 'Course modules', ''),
         ('tools', 'Winning Swipe Vault', ''),
         ('tools', 'AI-based landing page templates', ''),
         ('tools', 'Pre-call system templates', ''),

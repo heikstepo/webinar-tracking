@@ -20,7 +20,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 # --------------------------------------------------------------- the words --
 TOOLS = [
-    ('14 course modules', ''),
+    ('Course modules', ''),
     ('Winning Swipe Vault', 'ads, VSLs, funnels, webinars'),
     ('AI-based landing page templates', ''),
     ('Pre-call system templates',
@@ -50,19 +50,19 @@ WEEKLY = ['Test new ads and angles',
           'Put more budget on what&rsquo;s working',
           'Add warm-up content that leads see before the call']
 
-ALWAYS = ['Weekly 1 on 1 call', 'Weekly group consulting call',
-          'DM access, same-day replies Mon-Fri', 'Loom replies']
+ALWAYS = ['Weekly 1 on 1 call', 'DM access, same-day replies Mon-Fri',
+          'Loom replies']
 
 PHASES = ['Week 1', 'Weeks 2-3', 'Week 4 to Day 90']
 
 # slide 4: every deliverable, in the phase it is first handed over
 TIMELINE = [
     ('Week 1', 'Audit, Research + Angles', [
-        ('dfy', 'Full market research', ''),
-        ('dfy', 'First campaign&rsquo;s angles + which ads to write', ''),
-        ('dfy', 'Ad account + funnel review Loom', ''),
+        ('dfy', 'DFY market research', ''),
+        ('dfy', 'DFY first campaign&rsquo;s angles + which ads to run', ''),
+        ('dfy', 'DFY ad account + funnel review Loom', ''),
         ('support', '1h onboarding / audit call', ''),
-        ('tools', '14 course modules', ''),
+        ('tools', 'Course modules', ''),
         ('tools', 'Winning Swipe Vault', ''),
         ('tools', 'Landing page templates', ''),
         ('tools', 'Pre-call system templates', ''),
@@ -76,7 +76,7 @@ TIMELINE = [
         ('dfy', 'Loom reviews on every ad script', ''),
     ]),
     ('Week 4 to Day 90', 'Optimize + Scale', [
-        ('dfy', 'Weekly ad account + funnel review Looms', ''),
+        ('dfy', 'DFY weekly ad account + funnel review Looms', ''),
     ]),
 ]
 
@@ -144,9 +144,9 @@ s1 = '''%s
   </div>''' % (
     progress(0), head('Week 1', 'Audit, Research + Angles'),
     label('Done for you'),
-    card('dfy', 'Full market research')
-    + card('dfy', 'First campaign&rsquo;s angles + which ads to write')
-    + card('dfy', 'Ad account + funnel review Loom',
+    card('dfy', 'DFY market research')
+    + card('dfy', 'DFY first campaign&rsquo;s angles + which ads to run')
+    + card('dfy', 'DFY ad account + funnel review Loom',
            'if you&rsquo;re already running ads'),
     label('1 on 1 support'),
     card('support', '1h onboarding / audit call'),
@@ -173,7 +173,7 @@ s3 = '''%s
     <div class="o__col">
       %s
       <div class="o__hero o__card--dfy" data-step>
-        <p class="o__ht">Weekly ad account + funnel review Loom</p>
+        <p class="o__ht">DFY weekly ad account + funnel review Loom</p>
         <p class="o__hn">What to turn off, what to scale, what to test next</p>
       </div>
     </div>
