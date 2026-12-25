@@ -19,11 +19,11 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 # (slug, eyebrow, title, [(type, label, note)], small note under the list)
 CARDS = [
     ('offer-week-1', 'Week 1', 'Audit, Research + Angles', [
+        ('support', '1h onboarding / audit call', ''),
         ('dfy', 'DFY market research', ''),
         ('dfy', 'DFY first campaign&rsquo;s angles + which ads to run', ''),
         ('dfy', 'DFY ad account + funnel review Loom',
          'if you&rsquo;re already running ads'),
-        ('support', '1h onboarding / audit call', ''),
         ('tools', 'Access to everything from day 1', ''),
     ], ''),
 

@@ -58,10 +58,10 @@ PHASES = ['Week 1', 'Weeks 2-3', 'Week 4 to Day 90']
 # slide 4: every deliverable, in the phase it is first handed over
 TIMELINE = [
     ('Week 1', 'Audit, Research + Angles', [
+        ('support', '1h onboarding / audit call', ''),
         ('dfy', 'DFY market research', ''),
         ('dfy', 'DFY first campaign&rsquo;s angles + which ads to run', ''),
         ('dfy', 'DFY ad account + funnel review Loom', ''),
-        ('support', '1h onboarding / audit call', ''),
         ('tools', 'Course modules', ''),
         ('tools', 'Winning Swipe Vault', ''),
         ('tools', 'Landing page templates', ''),
@@ -143,13 +143,13 @@ s1 = '''%s
 
   </div>''' % (
     progress(0), head('Week 1', 'Audit, Research + Angles'),
+    label('1 on 1 support'),
+    card('support', '1h onboarding / audit call'),
     label('Done for you'),
     card('dfy', 'DFY market research')
     + card('dfy', 'DFY first campaign&rsquo;s angles + which ads to run')
     + card('dfy', 'DFY ad account + funnel review Loom',
            'if you&rsquo;re already running ads'),
-    label('1 on 1 support'),
-    card('support', '1h onboarding / audit call'),
     label('Templates + tools', 'Access to everything from day 1'),
     ''.join('<div class="o__tool" data-step><p>%s</p>%s</div>'
             % (t, '<span>%s</span>' % d if d else '') for t, d in TOOLS))
