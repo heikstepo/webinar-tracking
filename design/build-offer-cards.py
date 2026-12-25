@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""One card per week, in the shape of the case study cards.
+
+800x1080, a left edge for the camera to butt against, and one centred column
+with room around it. The crowding came from putting three phases, a key and a
+standing bar on one board at once; here each week is its own card and the long
+library gets a card of its own, so no card holds more than a handful of lines.
+
+The three types keep the colours they have everywhere else: the accent for
+done for you, ink for 1 on 1, a quiet grey for the standing library.
+
+    ./build-offer-cards.py    writes the cards and their 16:9 twins
+"""
+import os
+import re
+
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
+# (slug, eyebrow, title, [(type, label, note)], small note under the list)
+CARDS = [
+    ('offer-week-1', 'Week 1', 'Audit, Research + Angles', [
+        ('dfy', 'Full market research', ''),
+        ('dfy', 'First campaign&rsquo;s angles + which ads to write', ''),
+        ('dfy', 'Ad account + funnel review Loom',
+         'if you&rsquo;re already running ads'),
+        ('support', '1h onboarding / audit call', ''),
+        ('tools', 'Access to everything from day 1', ''),
+    ], ''),
+
+    ('offer-week-2-3', 'Weeks 2-3', 'Build + Launch', [
+        ('step', 'Offer', 'Rework the promise, pricing and packaging'),
+        ('step', 'Funnel', 'Landing page, VSL, pre-call system, tracking'),
+        ('step', 'Ads', 'Write and record the ads'),
+        ('step', 'Launch', 'First campaign goes live'),
+    ], 'Launch as soon as your part is done'),
+
+    ('offer-week-4-90', 'Week 4 to Day 90', 'Optimize + Scale', [
+        ('dfy', 'Weekly ad account + funnel review Loom',
+         'what to turn off, what to scale, what to test next'),
+        ('plain', 'Test new ads and angles', ''),
+        ('plain', 'Fix one funnel step at a time', ''),
+        ('plain', 'Put more budget on what&rsquo;s working', ''),
+        ('plain', 'Add warm-up content that leads see before the call', ''),
+    ], 'You know how to run it yourself'),
+
+    ('offer-weekly', 'Every week', 'For the full 90 days', [
+        ('support', 'Weekly 1 on 1 call', ''),
+        ('support', 'Weekly group consulting call', ''),
+        ('support', 'DM access, same-day replies Mon-Fri', ''),
+        ('support', 'Loom replies', ''),
+    ], ''),
+
+    ('offer-library', 'Templates + tools', 'Access to everything from day 1', [
+        ('tools', '14 course modules', ''),
+        ('tools', 'Winning Swipe Vault', ''),
+        ('tools', 'AI-based landing page templates', ''),
+        ('tools', 'Pre-call system templates', ''),
+        ('tools', 'Financial model calculator', ''),
+        ('tools', 'AI-based KPI tracker', ''),
+        ('tools', 'Market research prompts', ''),
+        ('tools', 'Ad scriptwriter prompt', ''),
+        ('tools', 'Campaign launch checklist', ''),
+    ], ''),
+]
+
+TPL = '''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>__TITLE__</title>
+<link rel="stylesheet" href="../4pi.css">
+<link rel="stylesheet" href="../voice-quiet.css">
+<style>
+/* ============================================================================
+   See build-offer-cards.py. The case study card's proportions: a narrow board,
+   one column, and more ground than type. Rows carry a dot in their type's
+   colour rather than a filled card, because a card this size only needs to
+   say which of the three a line is, not shout it.
+
+   Class names are prefixed wk; neither shared sheet uses them.
+   ========================================================================= */
+@page { size: __W__px __H__px; margin: 0; }
+
+.slide { width: __W__px; height: __H__px; padding: 90px __PX__px;
+         background: var(--ground); }
+.edge { position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+        background: #B9C0C9; }
+
+.wk { width: __CW__px; text-align: left; }
+
+.wk__eb {
+  margin: 0 0 16px; font-size: 26px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--blue);
+}
+.wk__t {
+  margin: 0; font-size: 56px; font-weight: 600; letter-spacing: -0.03em;
+  line-height: 1.06; color: var(--ink);
+}
+.wk__rule { width: 56px; height: 3px; border-radius: 2px; background: var(--blue);
+            margin: 34px 0 40px; }
+
+.wk__row { display: flex; align-items: flex-start; gap: 20px; }
+.wk__row + .wk__row { margin-top: 30px; }
+.wk__dot {
+  flex: none; width: 14px; height: 14px; margin-top: 13px; border-radius: 50%;
+  background: #C8CFD8;
+}
+.wk__dot--dfy { background: var(--blue); }
+.wk__dot--support { background: var(--ink); }
+.wk__dot--plain { width: 8px; height: 8px; margin-top: 16px; background: #CBD2DA; }
+
+.wk__l {
+  margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.016em;
+  line-height: 1.22; color: var(--ink);
+}
+.wk__row--plain .wk__l { font-weight: 500; }
+.wk__n {
+  margin: 8px 0 0; font-size: 23px; font-weight: 500; line-height: 1.3;
+  color: var(--ink-3);
+}
+
+/* the four build steps: the number carries the order, so no dot */
+.wk__row--step { gap: 22px; }
+.wk__num {
+  flex: none; width: 46px; margin-top: 4px;
+  font-size: 26px; font-weight: 700; color: var(--blue);
+}
+
+.wk__end {
+  margin: 44px 0 0; padding-top: 30px; border-top: 1px solid var(--hairline);
+  font-size: 25px; font-weight: 600; letter-spacing: -0.008em; color: var(--ink-2);
+}
+</style>
+</head>
+<body>
+
+<!-- no-autofit: its own canvas. -->
+<section class="slide slide--center slide--mid">
+__EDGE__
+  <div class="wk">
+    <p class="wk__eb">__EB__</p>
+    <h1 class="wk__t">__T__</h1>
+    <div class="wk__rule"></div>
+__ROWS__
+__END__
+  </div>
+</section>
+
+</body>
+</html>
+'''
+
+
+def _check_class_collisions():
+    css = open('4pi.css').read() + open('voice-quiet.css').read()
+    taken = set(re.findall(r'\.([a-zA-Z][\w-]*)', css))
+    mine = set(re.findall(r'^\.([a-zA-Z][\w-]*)', TPL, re.M)) - {'slide', 'edge'}
+    clash = sorted(mine & taken)
+    if clash:
+        raise SystemExit('class names already used by the shared stylesheets: '
+                         + ', '.join(clash))
+
+
+_check_class_collisions()
+
+
+def rows(items):
+    out, n = [], 0
+    for kind, label, note in items:
+        body = '<p class="wk__l">%s</p>' % label
+        if note:
+            body += '<p class="wk__n">%s</p>' % note
+        if kind == 'step':
+            n += 1
+            out.append('    <div class="wk__row wk__row--step">'
+                       '<span class="wk__num">%d</span><div>%s</div></div>'
+                       % (n, body))
+        else:
+            out.append('    <div class="wk__row wk__row--%s">'
+                       '<span class="wk__dot wk__dot--%s"></span><div>%s</div></div>'
+                       % (kind, kind, body))
+    return '\n'.join(out)
+
+
+os.makedirs('slides/wide', exist_ok=True)
+
+for slug, eb, title, items, end in CARDS:
+    for wide in (False, True):
+        w, h = (1920, 1080) if wide else (800, 1080)
+        out = (TPL.replace('__W__', str(w)).replace('__H__', str(h))
+                  .replace('__PX__', '120' if wide else '60')
+                  .replace('__CW__', '680')
+                  .replace('__TITLE__', title)
+                  .replace('__EB__', eb).replace('__T__', title)
+                  .replace('__ROWS__', rows(items))
+                  .replace('__END__',
+                           '    <p class="wk__end">%s</p>' % end if end else '')
+                  .replace('__EDGE__',
+                           '' if wide else '  <div class="edge"></div>'))
+        if wide:
+            out = out.replace('href="../', 'href="../../')
+        path = ('slides/wide/wide-%s.html' % slug) if wide else ('slides/%s.html' % slug)
+        open(path, 'w').write(out)
+    print('wrote slides/%s.html  (+ wide)' % slug)

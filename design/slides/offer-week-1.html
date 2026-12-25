@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Audit, Research + Angles</title>
+<link rel="stylesheet" href="../4pi.css">
+<link rel="stylesheet" href="../voice-quiet.css">
+<style>
+/* ============================================================================
+   See build-offer-cards.py. The case study card's proportions: a narrow board,
+   one column, and more ground than type. Rows carry a dot in their type's
+   colour rather than a filled card, because a card this size only needs to
+   say which of the three a line is, not shout it.
+
+   Class names are prefixed wk; neither shared sheet uses them.
+   ========================================================================= */
+@page { size: 800px 1080px; margin: 0; }
+
+.slide { width: 800px; height: 1080px; padding: 90px 60px;
+         background: var(--ground); }
+.edge { position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+        background: #B9C0C9; }
+
+.wk { width: 680px; text-align: left; }
+
+.wk__eb {
+  margin: 0 0 16px; font-size: 26px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--blue);
+}
+.wk__t {
+  margin: 0; font-size: 56px; font-weight: 600; letter-spacing: -0.03em;
+  line-height: 1.06; color: var(--ink);
+}
+.wk__rule { width: 56px; height: 3px; border-radius: 2px; background: var(--blue);
+            margin: 34px 0 40px; }
+
+.wk__row { display: flex; align-items: flex-start; gap: 20px; }
+.wk__row + .wk__row { margin-top: 30px; }
+.wk__dot {
+  flex: none; width: 14px; height: 14px; margin-top: 13px; border-radius: 50%;
+  background: #C8CFD8;
+}
+.wk__dot--dfy { background: var(--blue); }
+.wk__dot--support { background: var(--ink); }
+.wk__dot--plain { width: 8px; height: 8px; margin-top: 16px; background: #CBD2DA; }
+
+.wk__l {
+  margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.016em;
+  line-height: 1.22; color: var(--ink);
+}
+.wk__row--plain .wk__l { font-weight: 500; }
+.wk__n {
+  margin: 8px 0 0; font-size: 23px; font-weight: 500; line-height: 1.3;
+  color: var(--ink-3);
+}
+
+/* the four build steps: the number carries the order, so no dot */
+.wk__row--step { gap: 22px; }
+.wk__num {
+  flex: none; width: 46px; margin-top: 4px;
+  font-size: 26px; font-weight: 700; color: var(--blue);
+}
+
+.wk__end {
+  margin: 44px 0 0; padding-top: 30px; border-top: 1px solid var(--hairline);
+  font-size: 25px; font-weight: 600; letter-spacing: -0.008em; color: var(--ink-2);
+}
+</style>
+</head>
+<body>
+
+<!-- no-autofit: its own canvas. -->
+<section class="slide slide--center slide--mid">
+  <div class="edge"></div>
+  <div class="wk">
+    <p class="wk__eb">Week 1</p>
+    <h1 class="wk__t">Audit, Research + Angles</h1>
+    <div class="wk__rule"></div>
+    <div class="wk__row wk__row--dfy"><span class="wk__dot wk__dot--dfy"></span><div><p class="wk__l">Full market research</p></div></div>
+    <div class="wk__row wk__row--dfy"><span class="wk__dot wk__dot--dfy"></span><div><p class="wk__l">First campaign&rsquo;s angles + which ads to write</p></div></div>
+    <div class="wk__row wk__row--dfy"><span class="wk__dot wk__dot--dfy"></span><div><p class="wk__l">Ad account + funnel review Loom</p><p class="wk__n">if you&rsquo;re already running ads</p></div></div>
+    <div class="wk__row wk__row--support"><span class="wk__dot wk__dot--support"></span><div><p class="wk__l">1h onboarding / audit call</p></div></div>
+    <div class="wk__row wk__row--tools"><span class="wk__dot wk__dot--tools"></span><div><p class="wk__l">Access to everything from day 1</p></div></div>
+
+  </div>
+</section>
+
+</body>
+</html>
