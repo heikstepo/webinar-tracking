@@ -20,7 +20,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 # --------------------------------------------------------------- the words --
 TOOLS = [
-    ('Course modules', ''),
+    ('SOPs', ''),
     ('Winning Swipe Vault', 'ads, VSLs, funnels, webinars'),
     ('AI-based landing page templates', ''),
     ('Pre-call system templates',
@@ -62,7 +62,7 @@ TIMELINE = [
         ('dfy', 'DFY market research', ''),
         ('dfy', 'DFY first campaign&rsquo;s angles + which ads to run', ''),
         ('dfy', 'DFY ad account + funnel review Loom', ''),
-        ('tools', 'Course modules', ''),
+        ('tools', 'SOPs', ''),
         ('tools', 'Winning Swipe Vault', ''),
         ('tools', 'Landing page templates', ''),
         ('tools', 'Pre-call system templates', ''),

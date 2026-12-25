@@ -50,7 +50,7 @@ CARDS = [
     ], ''),
 
     ('offer-library', 'Templates + tools', 'Access to everything from day 1', [
-        ('tools', 'Course modules', ''),
+        ('tools', 'SOPs', ''),
         ('tools', 'Winning Swipe Vault', ''),
         ('tools', 'AI-based landing page templates', ''),
         ('tools', 'Pre-call system templates', ''),
