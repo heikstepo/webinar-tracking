@@ -77,14 +77,6 @@ CARDS = [
         ('fig', 'Zero to over $400K in cash collected', 'Rauf'),
     ], ''),
 
-    ('vsl-for-you', 'Who it&rsquo;s for', 'This is for you if', [
-        ('plain', '$10K to $30K a month with your high ticket offer', ''),
-        ('plain', 'Info, agency, consulting or coaching', ''),
-        ('plain', 'Closing on sales calls at $4K to $6K and up', ''),
-        ('plain', 'Proof of concept: people are actually buying', ''),
-        ('plain', 'Thinking about Meta ads, or tried them before', ''),
-    ], ''),
-
     ('vsl-not-for-you', 'Who it&rsquo;s not for', 'This is not for you', [
         ('plain', 'You&rsquo;re first starting out', ''),
         ('plain', 'No proof of concept for your offer at all', ''),
@@ -101,6 +93,21 @@ CARDS = [
         ('plain', 'If it&rsquo;s not a fit, I&rsquo;ll tell you', ''),
     ], ''),
 ]
+
+# Who it's for, built a point at a time: one card per line, each holding every
+# line before it, so the list grows on screen while he talks down it.
+FOR_YOU = [
+    '$10K to $30K a month with your high ticket offer',
+    'Info, agency, consulting or coaching',
+    'Closing on sales calls at $4K to $6K and up',
+    'Proof of concept: people are actually buying',
+    'Thinking about Meta ads, or tried them before',
+]
+
+CARDS += [('vsl-for-you-%d' % n, 'Who it&rsquo;s for', 'This is for you if',
+           [('plain', line, '') for line in FOR_YOU[:n]], '')
+          for n in range(1, len(FOR_YOU) + 1)]
+
 
 TPL = '''<!doctype html>
 <html lang="en">
@@ -186,7 +193,7 @@ TPL = '''<!doctype html>
 <!-- no-autofit: its own canvas. -->
 <section class="slide slide--center slide--mid">
 __EDGE__
-  <div class="wk">
+  <div class="wk"__WKSTYLE__>
     <p class="wk__eb">__EB__</p>
     <h1 class="wk__t">__T__</h1>
     <div class="wk__rule"></div>
@@ -235,12 +242,19 @@ def rows(items):
     return '\n'.join(out)
 
 
+# Cards that are steps of one build hold the height of the finished card, so
+# the heading and the first line sit still while the list grows under them.
+HOLD = {'vsl-for-you-%d' % n: 677 for n in range(1, len(FOR_YOU) + 1)}
+
 os.makedirs('slides/wide', exist_ok=True)
 
 for slug, eb, title, items, end in CARDS:
     for wide in (False, True):
         w, h = (1920, 1080) if wide else (800, 1080)
         out = (TPL.replace('__W__', str(w)).replace('__H__', str(h))
+                  .replace('__WKSTYLE__',
+                           ' style="min-height:%dpx"' % HOLD[slug]
+                           if slug in HOLD else '')
                   .replace('__PX__', '120' if wide else '60')
                   .replace('__CW__', '680')
                   .replace('__TITLE__', title)
