@@ -60,6 +60,46 @@ CARDS = [
         ('tools', 'Ad scriptwriter prompt', ''),
         ('tools', 'Campaign launch checklist', ''),
     ], ''),
+
+    # ---- the DWY VSL, in running order ------------------------------------
+    ('vsl-offer', 'The next 90 days',
+     'Meta ads into a predictable and consistent acquisition channel', [
+         ('plain', 'For your high ticket business', ''),
+         ('plain', 'Only qualified leads, day in and day out', ''),
+         ('plain', 'Even if you don&rsquo;t have a big audience', ''),
+     ], ''),
+
+    ('vsl-results', 'Done for you + done with you', 'A couple of results', [
+        ('fig', '$160K/mo in cash collected', 'Steven'),
+        ('fig', '$14K spent, over $110K back in a month', 'Nick'),
+        ('fig', 'Over $79K in the first month', 'Adam'),
+        ('fig', 'Well over seven figures', 'Simon'),
+        ('fig', 'Zero to over $400K in cash collected', 'Rauf'),
+    ], ''),
+
+    ('vsl-for-you', 'Who it&rsquo;s for', 'This is for you if', [
+        ('plain', '$10K to $30K a month with your high ticket offer', ''),
+        ('plain', 'Info, agency, consulting or coaching', ''),
+        ('plain', 'Closing on sales calls at $4K to $6K and up', ''),
+        ('plain', 'Proof of concept: people are actually buying', ''),
+        ('plain', 'Thinking about Meta ads, or tried them before', ''),
+    ], ''),
+
+    ('vsl-not-for-you', 'Who it&rsquo;s not for', 'This is not for you', [
+        ('plain', 'You&rsquo;re first starting out', ''),
+        ('plain', 'No proof of concept for your offer at all', ''),
+    ], 'Don&rsquo;t book a call'),
+
+    ('vsl-done-with-you', '90 days', 'Done with you', [
+        ('plain', 'Not a course, not a coaching offer', ''),
+        ('dfy', 'A couple of done for you elements on the key pieces', ''),
+    ], ''),
+
+    ('vsl-book-a-call', 'Below this video', 'Fill out the survey, book a call', [
+        ('plain', 'The first call is almost a consulting call', ''),
+        ('plain', 'I audit the account: what&rsquo;s working, what&rsquo;s not', ''),
+        ('plain', 'If it&rsquo;s not a fit, I&rsquo;ll tell you', ''),
+    ], ''),
 ]
 
 TPL = '''<!doctype html>
@@ -113,6 +153,16 @@ TPL = '''<!doctype html>
   line-height: 1.22; color: var(--ink);
 }
 .wk__row--plain .wk__l { font-weight: 500; }
+.wk__fig {
+  margin: 0; font-size: 42px; font-weight: 700; letter-spacing: -0.026em;
+  line-height: 1.1; color: var(--blue);
+}
+.wk__who {
+  margin: 10px 0 0; font-size: 26px; font-weight: 600; letter-spacing: -0.008em;
+  color: var(--ink-2);
+}
+.wk__row--fig + .wk__row--fig { margin-top: 38px; }
+
 .wk__n {
   margin: 8px 0 0; font-size: 23px; font-weight: 500; line-height: 1.3;
   color: var(--ink-3);
@@ -169,7 +219,11 @@ def rows(items):
         body = '<p class="wk__l">%s</p>' % label
         if note:
             body += '<p class="wk__n">%s</p>' % note
-        if kind == 'step':
+        if kind == 'fig':
+            out.append('    <div class="wk__row wk__row--fig"><div>'
+                       '<p class="wk__fig">%s</p><p class="wk__who">%s</p>'
+                       '</div></div>' % (label, note))
+        elif kind == 'step':
             n += 1
             out.append('    <div class="wk__row wk__row--step">'
                        '<span class="wk__num">%d</span><div>%s</div></div>'
